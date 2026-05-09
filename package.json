@@ -1,0 +1,22 @@
+{
+  "name": "bim-content-agent",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "agent": "./src/cli.js"
+  },
+  "description": "BIM content growth agent for Zhuoyu Smart, with master-agent APIs, review workflow, and publishing packages.",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "cli": "node src/cli.js",
+    "llm:check": "node src/cli.js llm check --json",
+    "knowledge:sync": "node scripts/sync-company-knowledge.mjs",
+    "package:app": "node scripts/package-agent-app.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

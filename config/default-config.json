@@ -1,0 +1,137 @@
+{
+  "agent_name": "bim-content-growth-agent",
+  "timezone": "Asia/Shanghai",
+  "review_policy": {
+    "mode": "review_before_publish",
+    "require_master_agent_review": true,
+    "high_risk_requires_human": true
+  },
+  "llm": {
+    "provider": "openai_compatible",
+    "base_url": "https://api.openai.com/v1",
+    "api_key": null,
+    "model": "gpt-5.4-mini",
+    "fallback_api_key": null,
+    "fallback_base_url": null,
+    "fallback_model": "gpt-4.1-mini",
+    "timeout_ms": 60000,
+    "temperature": 0.35,
+    "max_completion_tokens": null,
+    "reasoning_effort": null,
+    "prompt_version": "v1"
+  },
+  "automation_policy": {
+    "auto_publish_enabled": true,
+    "low_risk_auto_review_enabled": false,
+    "low_risk_auto_tuning_enabled": true,
+    "min_successful_reviews_before_auto": 8,
+    "high_risk_terms": ["政策", "标准", "导则", "客户案例", "承诺", "竞品", "第一", "唯一", "保证", "国家级"]
+  },
+  "content_workflow": {
+    "primary_channel": "wechat_service_account",
+    "video_multimodal_enabled": false,
+    "seo_enabled": false,
+    "required_steps": ["search", "generate_article", "human_approve", "generate_template", "publish"]
+  },
+  "schedule": {
+    "daily_search": "09:00",
+    "weekly_article_generation": "Monday 10:00",
+    "preferred_publish_time": "Wednesday 10:00"
+  },
+  "keywords": [
+    "BIM 数字化交付",
+    "BIM AI 智慧建筑",
+    "BIM 运维 建筑运营",
+    "建筑数据治理 BIM",
+    "BIM GIS 融合 智慧园区",
+    "建筑工程 数字化交付 标准"
+  ],
+  "exclude_keywords": ["招聘", "培训广告", "课程招生", "破解", "下载站"],
+  "knowledge_paths": [
+    "./references/brand/PROJECT_CONTEXT.md",
+    "./references/brand/DESIGN_SYSTEM.md",
+    "./references/brand/WEBSITE_DESIGN_GUIDE.md",
+    "./references/company-knowledge"
+  ],
+  "style_policy": {
+    "positioning": "建筑空间数字运营系统服务商",
+    "voice": "专业、克制、工程可信、面向客户理解",
+    "avoid": ["空泛AI口号", "未经证实的数据承诺", "夸大宣传", "大段复制外部资讯"],
+    "business_terms": [
+      "BIM",
+      "AIoT",
+      "数字化交付",
+      "3D轻量化",
+      "BIM/GIS融合",
+      "湖仓一体",
+      "建筑AI智能体",
+      "数据治理",
+      "运营闭环"
+    ]
+  },
+  "prompt_policy": {
+    "preferred_title_pattern": "从X到Y / 一文读懂 / 一文详解",
+    "section_density": "longform",
+    "target_reader": "业主、建设单位、项目管理与运维决策者",
+    "cta_style": "克制专业，引导咨询或持续关注",
+    "article_length_range": {
+      "min_chars": 1500,
+      "max_chars": 2000
+    }
+  },
+  "template_policy": {
+    "current_version": "branded_v1",
+    "fallback_version": "classic_v1",
+    "brand_accent": "#1d4ed8",
+    "highlight_tone": "专业工程感",
+    "visual_style": "editorial_system_pro"
+  },
+  "image_generation": {
+    "provider": "openai",
+    "enabled": true,
+    "auto_generate_wechat_cover": true,
+    "api_key": null,
+    "base_url": "https://api.openai.com/v1",
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "aspect_ratio": "16:9",
+    "quality": "medium",
+    "background": "opaque",
+    "output_format": "png",
+    "response_format": "base64",
+    "prompt_optimizer": true
+  },
+  "wechat_service_account": {
+    "mode": "wechat_draft_api",
+    "account_name": "卓羽智能服务号",
+    "author": "卓羽智能",
+    "app_id": null,
+    "app_secret": null,
+    "default_thumb_media_id": null,
+    "publish_api_base_url": "https://api.weixin.qq.com",
+    "allow_manual_fallback": true
+  },
+  "wechat_channels_account": {
+    "mode": "manual_package",
+    "account_name": "卓羽智能视频号"
+  },
+  "website_target": {
+    "mode": "manual_package",
+    "base_url": "https://zhuoyusmart.top"
+  },
+  "video_template": {
+    "duration_seconds": 90,
+    "aspect_ratio": "16:9",
+    "tone": "客户易懂的专业讲解",
+    "render_video_file": true
+  },
+  "seo_policy": {
+    "preferred_topics": ["BIM数字化交付", "智慧建筑运营", "BIM+AI", "建筑数据治理", "C塔类项目解决方案"],
+    "slug_prefix": "insights"
+  },
+  "tuning_policy": {
+    "auto_apply_low_risk": true,
+    "allow_project_agent_apply_low_risk": true,
+    "require_master_agent_for_medium_or_high": true
+  }
+}

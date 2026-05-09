@@ -1,0 +1,366 @@
+[
+  {
+    "slide": 1,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-01.png",
+    "images_used": 0,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎"
+  },
+  {
+    "slide": 2,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-02.png",
+    "images_used": 1,
+    "images_skipped": 0,
+    "text": "1\n、\n非专业人员在\nWeb\n浏览器、手机\nApp\n、大屏等设备上方便应用\n3D\n模型\n；\n2\n、\n将\n3D\n模型\n/\n数据嵌入于各类业务应用软件系统；\n3\n、\n可实现不同格式\n3D\n模型\n/\n数据集成组合；\n4\n、\n让\n3D\n模型\n/\n数据传输更快捷、渲染更流畅美观；\n3D\n轻量化技术（引擎）是“数字孪生”产业链的关键点\n原始\n3D/BIM\n模型到\n3D/BIM\n应用的转换器和核心支撑！"
+  },
+  {
+    "slide": 3,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-03.png",
+    "images_used": 1,
+    "images_skipped": 0,
+    "text": "引擎应用领域\n引擎简介\n资质\n引擎开发案例\n典型\n应用点\n售后服务"
+  },
+  {
+    "slide": 4,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-04.png",
+    "images_used": 0,
+    "images_skipped": 0,
+    "text": "引擎应用领域\nPart 1"
+  },
+  {
+    "slide": 5,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-05.png",
+    "images_used": 2,
+    "images_skipped": 0,
+    "text": "应用领域\n-\n工程建筑行业\nBIM\n应用\nBIM/GIS\n轻量化技术是工程建筑行业（\nAEC\n）各类设计院、施工企业、咨询单位、软件服务商或集成商开展\n各类\nBIM/GIS\n应用\n的刚需，包括设计成果协同系统、施工阶段协同管理系统、数字化交付系统、全过程咨询系统、可视化运维系统等！"
+  },
+  {
+    "slide": 6,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-06.png",
+    "images_used": 2,
+    "images_skipped": 0,
+    "text": "应用领域\n-\n工业领域数字孪生\n/\n智能制造\n3D/GIS\n轻量化技术是煤炭采掘、石油化工、高端制造业、能源电力、航空航天、国防军工等行业实施\n数字化车间，智慧工厂、工业\n4.0\n等\n数字孪生应用\n的刚需！"
+  },
+  {
+    "slide": 7,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-07.png",
+    "images_used": 2,
+    "images_skipped": 0,
+    "text": "应用领域\n-\n智慧园区\n/\n城市\nGIS+BIM+\n城市基础\n/\n运营数据\n=CIM\n。\nGIS/BIM\n轻量化技术是开展\n智慧园区、智慧城市平台\n建设的可视化底座和基础！"
+  },
+  {
+    "slide": 8,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-08.png",
+    "images_used": 0,
+    "images_skipped": 0,
+    "text": "引擎简介及\n资质\nPart 2"
+  },
+  {
+    "slide": 9,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-09.png",
+    "images_used": 0,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n技术原理\n3D\n模型\n数据提取\n数模分离\n3D\n几何数据\n模型结构\n及属性数据\n轻量化处理\n（实例化技术）\n（参数化技术）\n（浮点压缩技术）\n（\nLOD\n金字塔构造）\n几何数据实时渲染及数据管理\n（多线程渲染）\n（块合并渲染）\n（参数绘制）\n（\nLOD\n数据调度）\n……\n（数据管理）\n（数据融合）\n……\n同步业务系统数据库\n浏览器端\nWebGL\n渲染\n服务器端渲染\n+WebRTC\n推流"
+  },
+  {
+    "slide": 10,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-10.png",
+    "images_used": 0,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n架构与组成\n引擎管理控制台\n2D/3D\n模型\n轻量化子系统\nWeb\n端模型渲染\n子系统\n各\nCAD\n软件轻量化导出插件\n几何数据\n轻量化模块\nWebGL\n渲染\n模块\n服务器\n/\n云端渲染模块\n引擎授权\n模块\n模型基础\n数据服务"
+  },
+  {
+    "slide": 11,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-11.png",
+    "images_used": 0,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n优势\n优势\n1\n自主开发、技术领先、\n成熟度高、国内近\n6\n00\n家客户、\n超\n10\n00\n多\n真实项目的\n验证\n！\n2\n支持\n3D\n模型格式多\n、满足工程建筑、\n制造业\n/\n石油化工\n、智慧城市需要\n！\n3\n超千万级构件、复杂大模型的\nWeb\n端\n/App\n加载、\n轻量化速度快，功能强大！\n4\n同时提供\nWebGL\n与服务端渲染两种技术产品，满足不同场景应用需要\n！\n5\n3D\n无缝集成，媲美专业\nGIS\n引擎\n，\n支持线性工程\n与大场景应用\n！\n6\n支持\nWindow/Linux\n系统\n/\n麒麟\nOS\n、\nARM\n架构、提供集群轻量化方案、更有免费商用版\n！\n7\n纯中间件产品、\nAPI\n及\n模型属性\n数据\nDB\n全开放、二次开发\n（不限开发语言）\n方便灵活！"
+  },
+  {
+    "slide": 12,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-12.png",
+    "images_used": 0,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n轻量化速度快\n独有数据压缩算法\n+\n实例化技术\n+\n参数化技术，大大提升了\nBIM\n模型的轻量化能力，\n最高可达\n100\n倍以上！\n算法\n在\n服务器端轻量化\n3D\n模型采用\n多进程和多线程技术，大大提升了轻量化速度，充分\n发挥了\n服务器硬件性能\n，平均轻量化速度可达\n50M/\n分钟\n（因服务器硬件配置可能会有差异）\n。\n技术\n服务器端轻量化\n提供异常模型跳出机制，保证了系统的健壮性\n，\n经过了\n中铁四局\n平均每天轻量化超\n300\n个\nBIM\n模型\n的\n真实项目\n检验。\n验证"
+  },
+  {
+    "slide": 13,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-13.png",
+    "images_used": 16,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n支持多源模型数据融合\n直接支持以下\n3D/BIM\n建模软件格式输出（提供软件客户端轻量化插件或服务器端直接轻量化）\nSP3D"
+  },
+  {
+    "slide": 14,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-14.png",
+    "images_used": 1,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n- WebGL\n渲染技术产品展示\n01\n02\n可通过渲染实例常驻内存方式，实现各类模型的秒加；\n独立专利\nLOD\n技术，对大体量\nBIM\n模型进行自动轮廓模型生成及\n多级空间切分\n处理，采用\n动态加载\n/\n动态渲染\n，实现了大模型的流畅加载渲染。\n18Gb\nPDMS\n模型的多级\nLOD\n加载与流畅浏览操作\n渲染性能好支持大模型加载"
+  },
+  {
+    "slide": 15,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-15.png",
+    "images_used": 4,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n- WebGL\n渲染技术产品展示\n采用点法线渲染技术，在控制三角面片数据量的情况下，保证了模型曲面显示效果！"
+  },
+  {
+    "slide": 16,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-16.png",
+    "images_used": 4,
+    "images_skipped": 0,
+    "text": "支持\nPBR\n材质效果\n3D\n轻量化融合引擎\n- WebGL\n渲染技术产品展示"
+  },
+  {
+    "slide": 17,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-17.png",
+    "images_used": 4,
+    "images_skipped": 0,
+    "text": "支持\nUE\n美化模型导入和效果复原\n3D\n轻量化融合引擎\n-\n服务器端渲染技术产品展示"
+  },
+  {
+    "slide": 18,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-18.png",
+    "images_used": 4,
+    "images_skipped": 0,
+    "text": "服务器端渲染技术效果\n3D\n轻量化融合引擎\n-\n服务器端渲染技术产品展示"
+  },
+  {
+    "slide": 19,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-19.png",
+    "images_used": 4,
+    "images_skipped": 0,
+    "text": "支持\nWGS84\n坐标系、国家\n2000\n标准坐标系、国家\n2000\n地方坐标系、西安\n80\n坐标系、北京\n54\n坐标系\n。\n长跨度的线性工程，地球曲面与\nBIM\n模型平面坐标间会存在偏差，需要将\nBIM\n模型按照真实桥面坐标系进行“弯曲”才能实现\nBIM\n模型与\nGIS\n球面模型无缝贴合。\n3D\n轻量化融合引擎\n-BIM/GIS\n无缝集成"
+  },
+  {
+    "slide": 20,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-20.png",
+    "images_used": 4,
+    "images_skipped": 0,
+    "text": "支持\nWGS84\n坐标系、国家\n2000\n标准坐标系、国家\n2000\n地方坐标系、西安\n80\n坐标系、北京\n54\n坐标系\n。\n长跨度的线性工程，地球曲面与\nBIM\n模型平面坐标间会存在偏差，需要将\nBIM\n模型按照真实桥面坐标系进行“弯曲”才能实现\nBIM\n模型与\nGIS\n球面模型无缝贴合。\n3D\n轻量化融合引擎\n-BIM/GIS\n无缝集成"
+  },
+  {
+    "slide": 21,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-21.png",
+    "images_used": 2,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-BIM/GIS\n无缝集成\n倾斜设摄影模型手工单体化\n倾斜摄影模型区域裁切"
+  },
+  {
+    "slide": 22,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-22.png",
+    "images_used": 0,
+    "images_skipped": 2,
+    "text": "3D\n轻量化融合引擎\n-BIM/GIS\n无缝集成\n自动解析点位数据文件自动进行卫星影像或倾斜摄影裁剪"
+  },
+  {
+    "slide": 23,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-23.png",
+    "images_used": 2,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-BIM/GIS\n无缝集成\n倾斜摄影模型压平功能"
+  },
+  {
+    "slide": 24,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-24.png",
+    "images_used": 8,
+    "images_skipped": 0,
+    "text": "二十项目软著、两项发明专利及系统、国产系统\n及数据库认证\n资料\n3D\n轻量化融合引擎\n-\n资质\n资料"
+  },
+  {
+    "slide": 25,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-25.png",
+    "images_used": 1,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n二次开发\n引擎二次开发\n无需学习\nUE\n等专业\n3D\n开发工具\n提供基本模型上传、下载、轻量化、模型功能操作、合模、分享模型示例\nDemo\n程序源代码\n支持各类数据库应用\nWeb\n前端\nJS\n即可调用引擎\nAPI\n接口、更提供\nVue\n前端框架示例\n01\n02\n03\n04\n05\n06\n后端支持各类开发语言、包括\nC#\n、\nJava\n等\n大量样例代码拷贝使用"
+  },
+  {
+    "slide": 26,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-26.png",
+    "images_used": 1,
+    "images_skipped": 0,
+    "text": "引擎开发案例\nPart 3"
+  },
+  {
+    "slide": 27,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-27.png",
+    "images_used": 2,
+    "images_skipped": 0,
+    "text": "某工程项目\nBIM\n电子沙盘\n3D\n轻量化融合引擎\n-\n应用案例"
+  },
+  {
+    "slide": 28,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-28.png",
+    "images_used": 1,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n应用案例\n施工项目库\n监管平台"
+  },
+  {
+    "slide": 29,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-29.png",
+    "images_used": 2,
+    "images_skipped": 0,
+    "text": "智慧工厂\n/\n智慧车间数字孪生沙盘\n3D\n轻量化融合引擎\n-\n应用案例"
+  },
+  {
+    "slide": 30,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-30.png",
+    "images_used": 4,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n应用案例\n某智慧工厂项目"
+  },
+  {
+    "slide": 31,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-31.png",
+    "images_used": 5,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n应用案例\n某\n化\n工\n园\n区\n项\n目"
+  },
+  {
+    "slide": 32,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-32.png",
+    "images_used": 2,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n应用案例\n某医院运维平台"
+  },
+  {
+    "slide": 33,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-33.png",
+    "images_used": 1,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n应用案例\n某或者站地下管网运维平台"
+  },
+  {
+    "slide": 34,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-34.png",
+    "images_used": 2,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n应用案例\n某预制梁场项目"
+  },
+  {
+    "slide": 35,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-35.png",
+    "images_used": 2,
+    "images_skipped": 0,
+    "text": "2D/3D/BIM/GIS\n引擎部分\n应用（交通、\n水利）\n3D\n轻量化融合引擎\n-\n应用案例"
+  },
+  {
+    "slide": 36,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-36.png",
+    "images_used": 2,
+    "images_skipped": 0,
+    "text": "2D/3D/BIM/GIS\n引擎部分\n应用（片区开发、园区）\n3D\n轻量化融合引擎\n-\n应用案例"
+  },
+  {
+    "slide": 37,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-37.png",
+    "images_used": 1,
+    "images_skipped": 0,
+    "text": "典型\n应用点\nPart 4"
+  },
+  {
+    "slide": 38,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-38.png",
+    "images_used": 2,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n典型\n应用点\n模型爆炸\n二三位联动（构件级）"
+  },
+  {
+    "slide": 39,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-39.png",
+    "images_used": 2,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n典型应用点\n第一人称漫游\n虚拟巡检"
+  },
+  {
+    "slide": 40,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-40.png",
+    "images_used": 2,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n典型应用点\n喷泉效果\n管道流水效果"
+  },
+  {
+    "slide": 41,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-41.png",
+    "images_used": 2,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n典型应用点\n雷达扫描效果\n热力图效果"
+  },
+  {
+    "slide": 42,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-42.png",
+    "images_used": 2,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n典型应用点\n科技流光效果\n模型边界渲染效果"
+  },
+  {
+    "slide": 43,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-43.png",
+    "images_used": 1,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n典型\n应用点\n风电场\n风轨迹动态效果、风切片  效果以及图谱效果\n80%\n仿真数据轻量化展示"
+  },
+  {
+    "slide": 44,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-44.png",
+    "images_used": 1,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n典型应用点\n机械加工行业之设备运行模拟"
+  },
+  {
+    "slide": 45,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-45.png",
+    "images_used": 1,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n典型\n应用点\n机器人动作模拟"
+  },
+  {
+    "slide": 46,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-46.png",
+    "images_used": 1,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n典型应用\n点\n实时测距应用"
+  },
+  {
+    "slide": 47,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-47.png",
+    "images_used": 1,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n典型\n应用点\n水流气流模拟"
+  },
+  {
+    "slide": 48,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-48.png",
+    "images_used": 1,
+    "images_skipped": 0,
+    "text": "售后服务\nPart 5"
+  },
+  {
+    "slide": 49,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-49.png",
+    "images_used": 0,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n最佳选择\n3D\n引擎\n私有化部署；数据更安全；支持局域网内部署；不限制客户端数量\n提供免费商用版本；满足\n70%\n项目需求\n超高性价比；已采购功能终身免费升级\n一键安装；免去负责配置\n01\n02\n03\n04"
+  },
+  {
+    "slide": 50,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-50.png",
+    "images_used": 0,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n售后承诺\n质保时间\n我公司\n承诺为用户\n提供\n1\n年的\n产品\n免费质保服务\n。\nBUG\n修复\n我公司承诺为\n客户\n提供系统缺陷（\nBug\n）的终身免费修复服务\n。\n升级服务\n我公司承诺对用户\n已经采购的引擎功能模块提供终身免费升级服务\n迁移服务\n我公司承诺为\n客户提供\n部署服务器更换时的免费迁移服务！"
+  },
+  {
+    "slide": 51,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-51.png",
+    "images_used": 0,
+    "images_skipped": 0,
+    "text": "3D\n轻量化融合引擎\n-\n二次开发服务与支持\n1\n2\n3\n提供面对面的二次开发培训课程（\n2\n天\n/5\n天课程包）\n1\n、\n引擎二次开发总体介绍\n及\n引擎二次开发接口说\n2、\n引擎二次开发案例讲解及代码解析\n3、\n引擎二次开发常见问题\n分析\n4\n、\n引擎二次开发\n面对面\n答疑解惑\n免费二次开发电话支持服务\n1\n、\n5\n*\n8\n小时二次开发电话技术支持；\n2、\n专业资深\nBIM\n应用开发工程师提供技术支持；\n提供免费源代码资源、技术资料下载服务。"
+  },
+  {
+    "slide": 52,
+    "preview": "/Users/Weishengsu/dev/zhuoyusmart/artifacts/3d-engine/slide-image-previews/slide-52.png",
+    "images_used": 0,
+    "images_skipped": 0,
+    "text": "谢谢观看、欢迎您直接联系我们\n刘建设：\n17792851682\n（同\n微信）"
+  }
+]

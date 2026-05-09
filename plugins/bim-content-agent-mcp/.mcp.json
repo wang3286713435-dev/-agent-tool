@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "bim-content-agent": {
+      "command": "node",
+      "args": [
+        "./scripts/mcp-server.mjs"
+      ],
+      "env": {
+        "BIM_AGENT_BASE_URL": "http://127.0.0.1:4017",
+        "BIM_AGENT_AUTO_START": "true"
+      },
+      "note": "Bridges the local BIM Content Agent HTTP service into MCP tools for the master agent."
+    }
+  }
+}

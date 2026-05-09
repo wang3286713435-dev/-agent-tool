@@ -1,0 +1,1120 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/29gr2p8n",
+    "id": "29gr2p8n",
+    "slide": 11,
+    "layoutId": "/ppt/slideLayouts/slideLayout2.xml",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt",
+      "PingFang SC"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "/ppt/slideLayouts/slideLayout2.xml",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "/ppt/slideMasters/slideMaster1.xml",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/4vmtwra5",
+      "id": "35",
+      "name": "interior-bg",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image11.png",
+        "contentType": "image/png",
+        "byteLength": 737535
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image11.png",
+        "contentType": "image/png",
+        "byteLength": 737535
+      }
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9gr2p8nq",
+      "id": "2",
+      "name": "page-bg",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(255, 255, 255, 0.84)",
+      "lineColor": "rgba(255, 255, 255, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gvy90je9",
+      "id": "3",
+      "name": "top-wash",
+      "bbox": [
+        0,
+        0,
+        1920,
+        160
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(18, 103, 216, 0.06)",
+      "lineColor": "rgba(255, 255, 255, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r2p8nqxs",
+      "id": "4",
+      "name": "left-rule",
+      "bbox": [
+        0,
+        0,
+        8,
+        1080
+      ],
+      "geometry": "rect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2hwfyxob",
+      "id": "5",
+      "name": "slide-title",
+      "bbox": [
+        72,
+        48,
+        1420,
+        44
+      ],
+      "geometry": "rect",
+      "text": "安全施工实时监测",
+      "textPreview": "安全施工实时监测",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "安全施工实时监测"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "安全施工实时监测",
+          "runs": [
+            {
+              "index": 1,
+              "text": "安全施工实时监测",
+              "fontSize": 43,
+              "typeface": "PingFang SC",
+              "color": "#1D2738",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/94fu18jq",
+      "id": "6",
+      "name": "title-rule",
+      "bbox": [
+        72,
+        102,
+        112,
+        5
+      ],
+      "geometry": "rect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kjm1cfa9",
+      "id": "7",
+      "name": "slide-subtitle",
+      "bbox": [
+        72,
+        116,
+        254,
+        18
+      ],
+      "geometry": "rect",
+      "text": "统一展示施工现场典型AI识别场景",
+      "textPreview": "统一展示施工现场典型AI识别场景",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "统一展示施工现场典型AI识别场景"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "统一展示施工现场典型AI识别场景",
+          "runs": [
+            {
+              "index": 1,
+              "text": "统一展示施工现场典型AI识别场景",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#46556B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rqd4vmtw",
+      "id": "8",
+      "name": "header-brand",
+      "bbox": [
+        1420,
+        62,
+        420,
+        18
+      ],
+      "geometry": "rect",
+      "text": "卓羽智能 | C塔建设整体方案",
+      "textPreview": "卓羽智能 | C塔建设整体方案",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "卓羽智能 | C塔建设整体方案"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "卓羽智能 | C塔建设整体方案",
+          "runs": [
+            {
+              "index": 1,
+              "text": "卓羽智能 | C塔建设整体方案",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#75839A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/25kb6xkf",
+      "id": "9",
+      "bbox": [
+        72,
+        1026,
+        144,
+        16
+      ],
+      "geometry": "rect",
+      "text": "建筑数字技术服务商",
+      "textPreview": "建筑数字技术服务商",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "建筑数字技术服务商"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "建筑数字技术服务商",
+          "runs": [
+            {
+              "index": 1,
+              "text": "建筑数字技术服务商",
+              "fontSize": 16,
+              "typeface": "PingFang SC",
+              "color": "#75839A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4fu18jqh",
+      "id": "10",
+      "bbox": [
+        1538,
+        1026,
+        304,
+        16
+      ],
+      "geometry": "rect",
+      "text": "数据智能助力建筑全生命周期的数字化转型",
+      "textPreview": "数据智能助力建筑全生命周期的数字化转型",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据智能助力建筑全生命周期的数字化转型"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据智能助力建筑全生命周期的数字化转型",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据智能助力建筑全生命周期的数字化转型",
+              "fontSize": 16,
+              "typeface": "PingFang SC",
+              "color": "#75839A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/bat47y1k",
+      "id": "36",
+      "name": "photo-翻越防护设置",
+      "bbox": [
+        96,
+        190,
+        380,
+        226
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image12.png",
+        "contentType": "image/png",
+        "byteLength": 1639555
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image12.png",
+        "contentType": "image/png",
+        "byteLength": 1639555
+      }
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m94fu18j",
+      "id": "12",
+      "name": "mini-翻越防护设置",
+      "bbox": [
+        96,
+        420,
+        380,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D7E5F6",
+      "lineWidth": 1
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fu18jqh0",
+      "id": "13",
+      "name": "mini-text-翻越防护设置",
+      "bbox": [
+        104,
+        430,
+        364,
+        12
+      ],
+      "geometry": "rect",
+      "text": "翻越防护设置",
+      "textPreview": "翻越防护设置",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "翻越防护设置"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "翻越防护设置",
+          "runs": [
+            {
+              "index": 1,
+              "text": "翻越防护设置",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/mp0bi9s3",
+      "id": "37",
+      "name": "photo-防护措施不规范",
+      "bbox": [
+        514,
+        190,
+        250,
+        226
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image13.png",
+        "contentType": "image/png",
+        "byteLength": 1010605
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image13.png",
+        "contentType": "image/png",
+        "byteLength": 1010605
+      }
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xobm58z2",
+      "id": "15",
+      "name": "mini-防护措施不规范",
+      "bbox": [
+        514,
+        420,
+        250,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D7E5F6",
+      "lineWidth": 1
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qxs72x4n",
+      "id": "16",
+      "name": "mini-text-防护措施不规范",
+      "bbox": [
+        522,
+        430,
+        236,
+        12
+      ],
+      "geometry": "rect",
+      "text": "防护措施不规范",
+      "textPreview": "防护措施不规范",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "防护措施不规范"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "防护措施不规范",
+          "runs": [
+            {
+              "index": 1,
+              "text": "防护措施不规范",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/t83itgfm",
+      "id": "38",
+      "name": "photo-工具使用不规范",
+      "bbox": [
+        802,
+        190,
+        280,
+        226
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image14.png",
+        "contentType": "image/png",
+        "byteLength": 264782
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image14.png",
+        "contentType": "image/png",
+        "byteLength": 264782
+      }
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4zidonyd",
+      "id": "18",
+      "name": "mini-工具使用不规范",
+      "bbox": [
+        802,
+        420,
+        280,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D7E5F6",
+      "lineWidth": 1
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xkf6dcbu",
+      "id": "19",
+      "name": "mini-text-工具使用不规范",
+      "bbox": [
+        810,
+        430,
+        264,
+        12
+      ],
+      "geometry": "rect",
+      "text": "工具使用不规范",
+      "textPreview": "工具使用不规范",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "工具使用不规范"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "工具使用不规范",
+          "runs": [
+            {
+              "index": 1,
+              "text": "工具使用不规范",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/4nap4r65",
+      "id": "39",
+      "name": "photo-人员离岗",
+      "bbox": [
+        1120,
+        190,
+        280,
+        226
+      ],
+      "contentType": "image/jpeg",
+      "asset": {
+        "assetId": "/ppt/media/image.jpeg",
+        "contentType": "image/jpeg",
+        "byteLength": 105610
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image.jpeg",
+        "contentType": "image/jpeg",
+        "byteLength": 105610
+      }
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8v6psfil",
+      "id": "21",
+      "name": "mini-人员离岗",
+      "bbox": [
+        1120,
+        420,
+        280,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D7E5F6",
+      "lineWidth": 1
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fa9w3m94",
+      "id": "22",
+      "name": "mini-text-人员离岗",
+      "bbox": [
+        1128,
+        430,
+        264,
+        12
+      ],
+      "geometry": "rect",
+      "text": "人员离岗",
+      "textPreview": "人员离岗",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "人员离岗"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "人员离岗",
+          "runs": [
+            {
+              "index": 1,
+              "text": "人员离岗",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/8jqh0fep",
+      "id": "40",
+      "name": "photo-睡岗",
+      "bbox": [
+        96,
+        500,
+        300,
+        266
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image15.png",
+        "contentType": "image/png",
+        "byteLength": 305311
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image15.png",
+        "contentType": "image/png",
+        "byteLength": 305311
+      }
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x4nap4r6",
+      "id": "24",
+      "name": "mini-睡岗",
+      "bbox": [
+        96,
+        770,
+        300,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D7E5F6",
+      "lineWidth": 1
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8jqh0fep",
+      "id": "25",
+      "name": "mini-text-睡岗",
+      "bbox": [
+        104,
+        780,
+        284,
+        12
+      ],
+      "geometry": "rect",
+      "text": "睡岗",
+      "textPreview": "睡岗",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "睡岗"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "睡岗",
+          "runs": [
+            {
+              "index": 1,
+              "text": "睡岗",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/x4nap4r6",
+      "id": "41",
+      "name": "photo-安保岗位长时间看手机",
+      "bbox": [
+        434,
+        500,
+        360,
+        266
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image16.png",
+        "contentType": "image/png",
+        "byteLength": 492713
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image16.png",
+        "contentType": "image/png",
+        "byteLength": 492713
+      }
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qd4vmtwr",
+      "id": "27",
+      "name": "mini-安保岗位长时间看手机",
+      "bbox": [
+        434,
+        770,
+        360,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D7E5F6",
+      "lineWidth": 1
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xs72x4na",
+      "id": "28",
+      "name": "mini-text-安保岗位长时间看手机",
+      "bbox": [
+        442,
+        780,
+        344,
+        12
+      ],
+      "geometry": "rect",
+      "text": "安保岗位长时间看手机",
+      "textPreview": "安保岗位长时间看手机",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "安保岗位长时间看手机"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "安保岗位长时间看手机",
+          "runs": [
+            {
+              "index": 1,
+              "text": "安保岗位长时间看手机",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/qd4vmtwr",
+      "id": "42",
+      "name": "photo-安保岗位长时间打电话",
+      "bbox": [
+        832,
+        500,
+        360,
+        266
+      ],
+      "contentType": "image/jpeg",
+      "asset": {
+        "assetId": "/ppt/media/image2.jpeg",
+        "contentType": "image/jpeg",
+        "byteLength": 51935
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image2.jpeg",
+        "contentType": "image/jpeg",
+        "byteLength": 51935
+      }
+    },
+    {
+      "order": 30,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2p8nqxs7",
+      "id": "30",
+      "name": "mini-安保岗位长时间打电话",
+      "bbox": [
+        832,
+        770,
+        360,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D7E5F6",
+      "lineWidth": 1
+    },
+    {
+      "order": 31,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ra5gbq1o",
+      "id": "31",
+      "name": "mini-text-安保岗位长时间打电话",
+      "bbox": [
+        840,
+        780,
+        344,
+        12
+      ],
+      "geometry": "rect",
+      "text": "安保岗位长时间打电话",
+      "textPreview": "安保岗位长时间打电话",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "安保岗位长时间打电话"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "安保岗位长时间打电话",
+          "runs": [
+            {
+              "index": 1,
+              "text": "安保岗位长时间打电话",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/fyxobm58",
+      "id": "43",
+      "name": "photo-工地人员跌倒",
+      "bbox": [
+        1230,
+        500,
+        420,
+        266
+      ],
+      "contentType": "image/jpeg",
+      "asset": {
+        "assetId": "/ppt/media/image3.jpeg",
+        "contentType": "image/jpeg",
+        "byteLength": 420857
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image3.jpeg",
+        "contentType": "image/jpeg",
+        "byteLength": 420857
+      }
+    },
+    {
+      "order": 33,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9gr2p8nq",
+      "id": "33",
+      "name": "mini-工地人员跌倒",
+      "bbox": [
+        1230,
+        770,
+        420,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D7E5F6",
+      "lineWidth": 1
+    },
+    {
+      "order": 34,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2hwfyxob",
+      "id": "34",
+      "name": "mini-text-工地人员跌倒",
+      "bbox": [
+        1238,
+        780,
+        404,
+        12
+      ],
+      "geometry": "rect",
+      "text": "工地人员跌倒",
+      "textPreview": "工地人员跌倒",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "工地人员跌倒"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "工地人员跌倒",
+          "runs": [
+            {
+              "index": 1,
+              "text": "工地人员跌倒",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": []
+}

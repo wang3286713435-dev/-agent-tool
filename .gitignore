@@ -1,0 +1,10 @@
+data/state.json
+exports/
+.env
+.env.local
+.DS_Store
+dist/
+.upgrade/
+.agents/.DS_Store
+docs/.DS_Store
+plugins/*/node_modules/

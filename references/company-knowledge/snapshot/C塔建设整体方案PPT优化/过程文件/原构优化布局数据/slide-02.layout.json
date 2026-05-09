@@ -1,0 +1,1010 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/pg3ex0nu",
+    "id": "pg3ex0nu",
+    "slide": 3,
+    "layoutId": "/ppt/slideLayouts/slideLayout2.xml",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt",
+      "PingFang SC"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "/ppt/slideLayouts/slideLayout2.xml",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "/ppt/slideMasters/slideMaster1.xml",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/9s36hcrm",
+      "id": "30",
+      "name": "interior-bg",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image2.png",
+        "contentType": "image/png",
+        "byteLength": 737535
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image2.png",
+        "contentType": "image/png",
+        "byteLength": 737535
+      }
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5o7qpg3e",
+      "id": "2",
+      "name": "page-bg",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(255, 255, 255, 0.68)",
+      "lineColor": "rgba(255, 255, 255, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g3ex0nux",
+      "id": "3",
+      "name": "top-wash",
+      "bbox": [
+        0,
+        0,
+        1920,
+        160
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(18, 103, 216, 0.08)",
+      "lineColor": "rgba(255, 255, 255, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r65wjudg",
+      "id": "4",
+      "name": "reading-wash",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(255, 255, 255, 0.12)",
+      "lineColor": "rgba(255, 255, 255, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ylc7u54z",
+      "id": "5",
+      "name": "bottom-tech-wash",
+      "bbox": [
+        0,
+        840,
+        1920,
+        240
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(18, 103, 216, 0.035)",
+      "lineColor": "rgba(18, 103, 216, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9cvixcze",
+      "id": "6",
+      "name": "left-rule",
+      "bbox": [
+        0,
+        0,
+        8,
+        1080
+      ],
+      "geometry": "rect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gr2p8nqx",
+      "id": "7",
+      "name": "slide-title",
+      "bbox": [
+        72,
+        48,
+        1320,
+        44
+      ],
+      "geometry": "rect",
+      "text": "项目背景理解",
+      "textPreview": "项目背景理解",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "项目背景理解"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "项目背景理解",
+          "runs": [
+            {
+              "index": 1,
+              "text": "项目背景理解",
+              "fontSize": 43,
+              "typeface": "PingFang SC",
+              "color": "#1D2738",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rytsvu9k",
+      "id": "8",
+      "name": "title-rule",
+      "bbox": [
+        72,
+        102,
+        112,
+        5
+      ],
+      "geometry": "rect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yd0z6103",
+      "id": "9",
+      "name": "slide-subtitle",
+      "bbox": [
+        72,
+        116,
+        302,
+        34
+      ],
+      "geometry": "rect",
+      "text": "围绕C塔的区位、建筑特征与建设愿景，\n形成一体化智慧建筑数字底座",
+      "textPreview": "围绕C塔的区位、建筑特征与建设愿景， | 形成一体化智慧建筑数字底座",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "围绕C塔的区位、建筑特征与建设愿景，"
+          },
+          {
+            "index": 2,
+            "text": "形成一体化智慧建筑数字底座"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "围绕C塔的区位、建筑特征与建设愿景，",
+          "runs": [
+            {
+              "index": 1,
+              "text": "围绕C塔的区位、建筑特征与建设愿景，",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#46556B"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "形成一体化智慧建筑数字底座",
+          "runs": [
+            {
+              "index": 1,
+              "text": "形成一体化智慧建筑数字底座",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#46556B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wb2hwfyx",
+      "id": "10",
+      "name": "header-brand",
+      "bbox": [
+        1420,
+        62,
+        420,
+        18
+      ],
+      "geometry": "rect",
+      "text": "卓羽智能 | C塔建设整体方案",
+      "textPreview": "卓羽智能 | C塔建设整体方案",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "卓羽智能 | C塔建设整体方案"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "卓羽智能 | C塔建设整体方案",
+          "runs": [
+            {
+              "index": 1,
+              "text": "卓羽智能 | C塔建设整体方案",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#75839A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lwval87e",
+      "id": "11",
+      "bbox": [
+        72,
+        1026,
+        144,
+        16
+      ],
+      "geometry": "rect",
+      "text": "建筑数字技术服务商",
+      "textPreview": "建筑数字技术服务商",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "建筑数字技术服务商"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "建筑数字技术服务商",
+          "runs": [
+            {
+              "index": 1,
+              "text": "建筑数字技术服务商",
+              "fontSize": 16,
+              "typeface": "PingFang SC",
+              "color": "#75839A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/e9cvixcz",
+      "id": "12",
+      "bbox": [
+        1538,
+        1026,
+        304,
+        16
+      ],
+      "geometry": "rect",
+      "text": "数据智能助力建筑全生命周期的数字化转型",
+      "textPreview": "数据智能助力建筑全生命周期的数字化转型",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据智能助力建筑全生命周期的数字化转型"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据智能助力建筑全生命周期的数字化转型",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据智能助力建筑全生命周期的数字化转型",
+              "fontSize": 16,
+              "typeface": "PingFang SC",
+              "color": "#75839A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/g7adsji5",
+      "id": "31",
+      "name": "project-photo",
+      "bbox": [
+        92,
+        188,
+        430,
+        270
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image3.png",
+        "contentType": "image/png",
+        "byteLength": 289653
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image3.png",
+        "contentType": "image/png",
+        "byteLength": 289653
+      }
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/w3m94fu1",
+      "id": "14",
+      "name": "chip-C塔",
+      "bbox": [
+        150,
+        610,
+        180,
+        180
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/loj2t83i",
+      "id": "15",
+      "name": "chip-text-C塔",
+      "bbox": [
+        164,
+        688,
+        152,
+        24
+      ],
+      "geometry": "rect",
+      "text": "C塔",
+      "textPreview": "C塔",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "C塔"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "C塔",
+          "runs": [
+            {
+              "index": 1,
+              "text": "C塔",
+              "fontSize": 25,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ex0nuxc3",
+      "id": "16",
+      "name": "card-地理区位",
+      "bbox": [
+        580,
+        188,
+        1180,
+        150
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F3F8FF",
+      "lineColor": "#C9D8EA",
+      "lineWidth": 1.1
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3itgfmlk",
+      "id": "17",
+      "name": "card-title-地理区位",
+      "bbox": [
+        598,
+        202,
+        1144,
+        24
+      ],
+      "geometry": "rect",
+      "text": "地理区位",
+      "textPreview": "地理区位",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "地理区位"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "地理区位",
+          "runs": [
+            {
+              "index": 1,
+              "text": "地理区位",
+              "fontSize": 24,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/szqtcj6t",
+      "id": "18",
+      "bbox": [
+        598,
+        234,
+        52,
+        3
+      ],
+      "geometry": "rect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lkjm1cfa",
+      "id": "19",
+      "name": "card-item-地理区位-0",
+      "bbox": [
+        598,
+        246,
+        1144,
+        20
+      ],
+      "geometry": "rect",
+      "text": "阐述C塔位于“超级十字”中心节点，作为“深湾都市核心”地标的战略地位。",
+      "textPreview": "阐述C塔位于“超级十字”中心节点，作为“深湾都市核心”地标的战略地位。",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "阐述C塔位于“超级十字”中心节点，作为“深湾都市核心”地标的战略地位。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "阐述C塔位于“超级十字”中心节点，作为“深湾都市核心”地标的战略地位。",
+          "runs": [
+            {
+              "index": 1,
+              "text": "阐述C塔位于“超级十字”中心节点，作为“深湾都市核心”地标的战略地位。",
+              "fontSize": 20,
+              "typeface": "PingFang SC",
+              "color": "#46556B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lc7u54zi",
+      "id": "20",
+      "name": "card-建筑特征",
+      "bbox": [
+        580,
+        374,
+        1180,
+        150
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F8FBFF",
+      "lineColor": "#C9D8EA",
+      "lineWidth": 1.1
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wra5gbq1",
+      "id": "21",
+      "name": "card-title-建筑特征",
+      "bbox": [
+        598,
+        388,
+        1144,
+        24
+      ],
+      "geometry": "rect",
+      "text": "建筑特征",
+      "textPreview": "建筑特征",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "建筑特征"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "建筑特征",
+          "runs": [
+            {
+              "index": 1,
+              "text": "建筑特征",
+              "fontSize": 24,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/36hcrmhk",
+      "id": "22",
+      "bbox": [
+        598,
+        420,
+        52,
+        3
+      ],
+      "geometry": "rect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 0
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/eloj2t83",
+      "id": "23",
+      "name": "card-item-建筑特征-0",
+      "bbox": [
+        598,
+        432,
+        1144,
+        20
+      ],
+      "geometry": "rect",
+      "text": "描述双塔布局、395米建筑高度、多业态（办公、商业、酒店、文化、交通）融合的复杂性。",
+      "textPreview": "描述双塔布局、395米建筑高度、多业态（办公、商业、酒店、文化、交通）融合的复杂性。",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "描述双塔布局、395米建筑高度、多业态（办公、商业、酒店、文化、交通）融合的复杂性。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "描述双塔布局、395米建筑高度、多业态（办公、商业、酒店、文化、交通）融合的复杂性。",
+          "runs": [
+            {
+              "index": 1,
+              "text": "描述双塔布局、395米建筑高度、多业态（办公、商业、酒店、文化、交通）融合的复杂性。",
+              "fontSize": 20,
+              "typeface": "PingFang SC",
+              "color": "#46556B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/l0rqd4vm",
+      "id": "24",
+      "name": "card-建设愿景",
+      "bbox": [
+        580,
+        560,
+        1180,
+        170
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F3F8FF",
+      "lineColor": "#C9D8EA",
+      "lineWidth": 1.1
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wfyxobm5",
+      "id": "25",
+      "name": "card-title-建设愿景",
+      "bbox": [
+        598,
+        574,
+        1144,
+        24
+      ],
+      "geometry": "rect",
+      "text": "建设愿景",
+      "textPreview": "建设愿景",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "建设愿景"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "建设愿景",
+          "runs": [
+            {
+              "index": 1,
+              "text": "建设愿景",
+              "fontSize": 24,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7u54zido",
+      "id": "26",
+      "bbox": [
+        598,
+        606,
+        52,
+        3
+      ],
+      "geometry": "rect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 0
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ed8bat47",
+      "id": "27",
+      "name": "card-item-建设愿景-0",
+      "bbox": [
+        598,
+        618,
+        1144,
+        20
+      ],
+      "geometry": "rect",
+      "text": "强调构建“自主可控、云边协同、数智融合”的数字底座，不仅服务于日常管理，更需支撑未来国际性优质资源的引入与多业态复合运营。",
+      "textPreview": "强调构建“自主可控、云边协同、数智融合”的数字底座，不仅服务于日常管理，更需支撑未来国际性优质资源的引入与多业态复合运营。",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "强调构建“自主可控、云边协同、数智融合”的数字底座，不仅服务于日常管理，更需支撑未来国际性优质资源的引入与多业态复合运营。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "强调构建“自主可控、云边协同、数智融合”的数字底座，不仅服务于日常管理，更需支撑未来国际性优质资源的引入与多业态复合运营。",
+          "runs": [
+            {
+              "index": 1,
+              "text": "强调构建“自主可控、云边协同、数智融合”的数字底座，不仅服务于日常管理，更需支撑未来国际性优质资源的引入与多业态复合运营。",
+              "fontSize": 19,
+              "typeface": "PingFang SC",
+              "color": "#46556B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/psfil0rq",
+      "id": "28",
+      "name": "vision-statement",
+      "bbox": [
+        400,
+        800,
+        1360,
+        116
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#EAF3FF",
+      "lineColor": "#BFD5F4",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/w7mp0bi9",
+      "id": "29",
+      "name": "vision-copy",
+      "bbox": [
+        424,
+        818,
+        1312,
+        42
+      ],
+      "geometry": "rect",
+      "text": "本项目的建设愿景是对C塔实现一个对设备管理、业务管理、数据管理、服务管理等内容的一体化信息平台，\n是C塔智慧建筑的重要基础和核心工具，为将C塔打造成领先的智慧建筑标杆提供重要支撑。",
+      "textPreview": "本项目的建设愿景是对C塔实现一个对设备管理、业务管理、数据管理、服务管理等内容的一体化信息平台， | 是C塔智慧建筑的重要基础和核心工具，为将C塔打造成领先的智慧建筑标杆提供重要支撑。",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "本项目的建设愿景是对C塔实现一个对设备管理、业务管理、数据管理、服务管理等内容的一体化信息平台，"
+          },
+          {
+            "index": 2,
+            "text": "是C塔智慧建筑的重要基础和核心工具，为将C塔打造成领先的智慧建筑标杆提供重要支撑。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "本项目的建设愿景是对C塔实现一个对设备管理、业务管理、数据管理、服务管理等内容的一体化信息平台，",
+          "runs": [
+            {
+              "index": 1,
+              "text": "本项目的建设愿景是对C塔实现一个对设备管理、业务管理、数据管理、服务管理等内容的一体化信息平台，",
+              "fontSize": 21,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "是C塔智慧建筑的重要基础和核心工具，为将C塔打造成领先的智慧建筑标杆提供重要支撑。",
+          "runs": [
+            {
+              "index": 1,
+              "text": "是C塔智慧建筑的重要基础和核心工具，为将C塔打造成领先的智慧建筑标杆提供重要支撑。",
+              "fontSize": 21,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": []
+}

@@ -1,0 +1,2129 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/mlkjm1cf",
+    "id": "mlkjm1cf",
+    "slide": 6,
+    "layoutId": "/ppt/slideLayouts/slideLayout2.xml",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt",
+      "PingFang SC"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "/ppt/slideLayouts/slideLayout2.xml",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "/ppt/slideMasters/slideMaster1.xml",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/hgn29gr2",
+      "id": "60",
+      "name": "interior-bg",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image5.png",
+        "contentType": "image/png",
+        "byteLength": 737535
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image5.png",
+        "contentType": "image/png",
+        "byteLength": 737535
+      }
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ovahoza1",
+      "id": "2",
+      "name": "white-readability-layer",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(255, 255, 255, 0.72)",
+      "lineColor": "rgba(255, 255, 255, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dg7adsji",
+      "id": "3",
+      "name": "slide-title",
+      "bbox": [
+        76,
+        58,
+        1768,
+        50
+      ],
+      "geometry": "rect",
+      "text": "场景二：数据处理与治理",
+      "textPreview": "场景二：数据处理与治理",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "场景二：数据处理与治理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "场景二：数据处理与治理",
+          "runs": [
+            {
+              "index": 1,
+              "text": "场景二：数据处理与治理",
+              "fontSize": 50,
+              "typeface": "PingFang SC",
+              "color": "#1D2433",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6hcrmhk3",
+      "id": "4",
+      "name": "title-rule",
+      "bbox": [
+        76,
+        120,
+        118,
+        5
+      ],
+      "geometry": "rect",
+      "fillColor": "#1167D8",
+      "lineColor": "#1167D8",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z25kb6xk",
+      "id": "5",
+      "name": "slide-subtitle",
+      "bbox": [
+        76,
+        138,
+        816,
+        24
+      ],
+      "geometry": "rect",
+      "text": "平台自动处理与 BIM 工程师人工审核协同，把杂乱资料转化为结构化数字资产。",
+      "textPreview": "平台自动处理与 BIM 工程师人工审核协同，把杂乱资料转化为结构化数字资产。",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "平台自动处理与 BIM 工程师人工审核协同，把杂乱资料转化为结构化数字资产。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "平台自动处理与 BIM 工程师人工审核协同，把杂乱资料转化为结构化数字资产。",
+          "runs": [
+            {
+              "index": 1,
+              "text": "平台自动处理与 BIM 工程师人工审核协同，把杂乱资料转化为结构化数字资产。",
+              "fontSize": 23,
+              "typeface": "PingFang SC",
+              "color": "#3F4A5F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/onyd0z61",
+      "id": "6",
+      "name": "compact-自动解析",
+      "bbox": [
+        76,
+        194,
+        428.5,
+        430
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F6FAFF",
+      "lineColor": "#C7D9F2",
+      "lineWidth": 1
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d8v6psfi",
+      "id": "7",
+      "name": "compact-title-自动解析",
+      "bbox": [
+        94,
+        210,
+        392,
+        22
+      ],
+      "geometry": "rect",
+      "text": "自动解析",
+      "textPreview": "自动解析",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "自动解析"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "自动解析",
+          "runs": [
+            {
+              "index": 1,
+              "text": "自动解析",
+              "fontSize": 22,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6dcbulwv",
+      "id": "8",
+      "bbox": [
+        94,
+        242,
+        64,
+        3
+      ],
+      "geometry": "rect",
+      "fillColor": "#1167D8",
+      "lineColor": "#1167D8",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vy90je9c",
+      "id": "9",
+      "name": "compact-bullet-自动解析",
+      "bbox": [
+        94,
+        254,
+        392,
+        18
+      ],
+      "geometry": "rect",
+      "text": "解析 BIM 模型并提取构件信息",
+      "textPreview": "解析 BIM 模型并提取构件信息",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "解析 BIM 模型并提取构件信息"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "解析 BIM 模型并提取构件信息",
+          "runs": [
+            {
+              "index": 1,
+              "text": "解析 BIM 模型并提取构件信息",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#3F4A5F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nuxc3ylc",
+      "id": "10",
+      "name": "compact-bullet-自动解析",
+      "bbox": [
+        94,
+        278,
+        392,
+        18
+      ],
+      "geometry": "rect",
+      "text": "识别构件编码、空间位置、专业属性",
+      "textPreview": "识别构件编码、空间位置、专业属性",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "识别构件编码、空间位置、专业属性"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "识别构件编码、空间位置、专业属性",
+          "runs": [
+            {
+              "index": 1,
+              "text": "识别构件编码、空间位置、专业属性",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#3F4A5F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/y90je9cv",
+      "id": "11",
+      "name": "compact-bullet-自动解析",
+      "bbox": [
+        94,
+        302,
+        392,
+        18
+      ],
+      "geometry": "rect",
+      "text": "按深圳标准（SZ-IFC）结构化存储",
+      "textPreview": "按深圳标准（SZ-IFC）结构化存储",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "按深圳标准（SZ-IFC）结构化存储"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "按深圳标准（SZ-IFC）结构化存储",
+          "runs": [
+            {
+              "index": 1,
+              "text": "按深圳标准（SZ-IFC）结构化存储",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#3F4A5F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5wjudg7a",
+      "id": "12",
+      "name": "compact-文档识别",
+      "bbox": [
+        522.5,
+        194,
+        428.5,
+        430
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F1FAF5",
+      "lineColor": "#C7D9F2",
+      "lineWidth": 1
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gbq1oryt",
+      "id": "13",
+      "name": "compact-title-文档识别",
+      "bbox": [
+        540,
+        210,
+        392,
+        22
+      ],
+      "geometry": "rect",
+      "text": "文档识别",
+      "textPreview": "文档识别",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "文档识别"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "文档识别",
+          "runs": [
+            {
+              "index": 1,
+              "text": "文档识别",
+              "fontSize": 22,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/n29gr2p8",
+      "id": "14",
+      "bbox": [
+        540,
+        242,
+        64,
+        3
+      ],
+      "geometry": "rect",
+      "fillColor": "#2E8B57",
+      "lineColor": "#2E8B57",
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yhgn29gr",
+      "id": "15",
+      "name": "compact-bullet-文档识别",
+      "bbox": [
+        540,
+        254,
+        392,
+        18
+      ],
+      "geometry": "rect",
+      "text": "对设计说明、验收资料进行 OCR",
+      "textPreview": "对设计说明、验收资料进行 OCR",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "对设计说明、验收资料进行 OCR"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "对设计说明、验收资料进行 OCR",
+          "runs": [
+            {
+              "index": 1,
+              "text": "对设计说明、验收资料进行 OCR",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#3F4A5F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/58z25kb6",
+      "id": "16",
+      "name": "compact-bullet-文档识别",
+      "bbox": [
+        540,
+        278,
+        392,
+        18
+      ],
+      "geometry": "rect",
+      "text": "抽取设备型号、厂家、日期等字段",
+      "textPreview": "抽取设备型号、厂家、日期等字段",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "抽取设备型号、厂家、日期等字段"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "抽取设备型号、厂家、日期等字段",
+          "runs": [
+            {
+              "index": 1,
+              "text": "抽取设备型号、厂家、日期等字段",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#3F4A5F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gn29gr2p",
+      "id": "17",
+      "name": "compact-bullet-文档识别",
+      "bbox": [
+        540,
+        302,
+        392,
+        18
+      ],
+      "geometry": "rect",
+      "text": "生成可检索的结构化文本",
+      "textPreview": "生成可检索的结构化文本",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "生成可检索的结构化文本"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "生成可检索的结构化文本",
+          "runs": [
+            {
+              "index": 1,
+              "text": "生成可检索的结构化文本",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#3F4A5F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/neloj2t8",
+      "id": "18",
+      "name": "compact-人工复核",
+      "bbox": [
+        969,
+        194,
+        428.5,
+        430
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F0FAFD",
+      "lineColor": "#C7D9F2",
+      "lineWidth": 1
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ytsvu9kn",
+      "id": "19",
+      "name": "compact-title-人工复核",
+      "bbox": [
+        988,
+        210,
+        392,
+        22
+      ],
+      "geometry": "rect",
+      "text": "人工复核",
+      "textPreview": "人工复核",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "人工复核"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "人工复核",
+          "runs": [
+            {
+              "index": 1,
+              "text": "人工复核",
+              "fontSize": 22,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2x4nap4r",
+      "id": "20",
+      "bbox": [
+        988,
+        242,
+        64,
+        3
+      ],
+      "geometry": "rect",
+      "fillColor": "#3AB7E8",
+      "lineColor": "#3AB7E8",
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vixczed8",
+      "id": "21",
+      "name": "compact-bullet-人工复核",
+      "bbox": [
+        988,
+        254,
+        392,
+        18
+      ],
+      "geometry": "rect",
+      "text": "BIM 工程师审核解析结果",
+      "textPreview": "BIM 工程师审核解析结果",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "BIM 工程师审核解析结果"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "BIM 工程师审核解析结果",
+          "runs": [
+            {
+              "index": 1,
+              "text": "BIM 工程师审核解析结果",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#3F4A5F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/k3q5o7qp",
+      "id": "22",
+      "name": "compact-bullet-人工复核",
+      "bbox": [
+        988,
+        278,
+        392,
+        18
+      ],
+      "geometry": "rect",
+      "text": "修正缺失、重复、错位的数据",
+      "textPreview": "修正缺失、重复、错位的数据",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "修正缺失、重复、错位的数据"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "修正缺失、重复、错位的数据",
+          "runs": [
+            {
+              "index": 1,
+              "text": "修正缺失、重复、错位的数据",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#3F4A5F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/donyd0z6",
+      "id": "23",
+      "name": "compact-bullet-人工复核",
+      "bbox": [
+        988,
+        302,
+        392,
+        18
+      ],
+      "geometry": "rect",
+      "text": "确认资料与构件的关联关系",
+      "textPreview": "确认资料与构件的关联关系",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "确认资料与构件的关联关系"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "确认资料与构件的关联关系",
+          "runs": [
+            {
+              "index": 1,
+              "text": "确认资料与构件的关联关系",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#3F4A5F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6psfil0r",
+      "id": "24",
+      "name": "compact-资产入库",
+      "bbox": [
+        1415.5,
+        194,
+        428.5,
+        430
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F7F7FF",
+      "lineColor": "#C7D9F2",
+      "lineWidth": 1
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/val87ed8",
+      "id": "25",
+      "name": "compact-title-资产入库",
+      "bbox": [
+        1434,
+        210,
+        392,
+        22
+      ],
+      "geometry": "rect",
+      "text": "资产入库",
+      "textPreview": "资产入库",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "资产入库"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "资产入库",
+          "runs": [
+            {
+              "index": 1,
+              "text": "资产入库",
+              "fontSize": 22,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kre1w7mp",
+      "id": "26",
+      "bbox": [
+        1434,
+        242,
+        64,
+        3
+      ],
+      "geometry": "rect",
+      "fillColor": "#6B7CFF",
+      "lineColor": "#6B7CFF",
+      "lineWidth": 0
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dcbulwva",
+      "id": "27",
+      "name": "compact-bullet-资产入库",
+      "bbox": [
+        1434,
+        254,
+        392,
+        18
+      ],
+      "geometry": "rect",
+      "text": "沉淀模型、构件、资料、影像资产",
+      "textPreview": "沉淀模型、构件、资料、影像资产",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "沉淀模型、构件、资料、影像资产"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "沉淀模型、构件、资料、影像资产",
+          "runs": [
+            {
+              "index": 1,
+              "text": "沉淀模型、构件、资料、影像资产",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#3F4A5F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2lszqtcj",
+      "id": "28",
+      "name": "compact-bullet-资产入库",
+      "bbox": [
+        1434,
+        278,
+        392,
+        18
+      ],
+      "geometry": "rect",
+      "text": "保留版本、来源和责任信息",
+      "textPreview": "保留版本、来源和责任信息",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "保留版本、来源和责任信息"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "保留版本、来源和责任信息",
+          "runs": [
+            {
+              "index": 1,
+              "text": "保留版本、来源和责任信息",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#3F4A5F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/v6psfil0",
+      "id": "29",
+      "name": "compact-bullet-资产入库",
+      "bbox": [
+        1434,
+        302,
+        392,
+        18
+      ],
+      "geometry": "rect",
+      "text": "支持后续查询、分发和驾驶舱调用",
+      "textPreview": "支持后续查询、分发和驾驶舱调用",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "支持后续查询、分发和驾驶舱调用"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "支持后续查询、分发和驾驶舱调用",
+          "runs": [
+            {
+              "index": 1,
+              "text": "支持后续查询、分发和驾驶舱调用",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#3F4A5F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/h4byhgn2",
+      "id": "30",
+      "name": "capability-治理规则",
+      "bbox": [
+        76,
+        644,
+        1768,
+        61
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F2F7FF",
+      "lineColor": "#C7D9F2",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 31,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sji5snel",
+      "id": "31",
+      "name": "capability-title-治理规则",
+      "bbox": [
+        98,
+        662,
+        150,
+        24
+      ],
+      "geometry": "rect",
+      "text": "治理规则",
+      "textPreview": "治理规则",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "治理规则"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "治理规则",
+          "runs": [
+            {
+              "index": 1,
+              "text": "治理规则",
+              "fontSize": 22,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3ylc7u54",
+      "id": "32",
+      "name": "tag-格式标准",
+      "bbox": [
+        262,
+        660,
+        214.29,
+        29
+      ],
+      "geometry": "roundRect",
+      "fillColor": "rgba(255, 255, 255, 0.86)",
+      "lineColor": "#C7D9F2",
+      "lineWidth": 1
+    },
+    {
+      "order": 33,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/adsji5sn",
+      "id": "33",
+      "name": "tag-text-格式标准",
+      "bbox": [
+        274,
+        666,
+        192,
+        16
+      ],
+      "geometry": "rect",
+      "text": "格式标准",
+      "textPreview": "格式标准",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "格式标准"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "格式标准",
+          "runs": [
+            {
+              "index": 1,
+              "text": "格式标准",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lszqtcj6",
+      "id": "34",
+      "name": "tag-命名标准",
+      "bbox": [
+        486.29,
+        660,
+        214.29,
+        29
+      ],
+      "geometry": "roundRect",
+      "fillColor": "rgba(255, 255, 255, 0.86)",
+      "lineColor": "#C7D9F2",
+      "lineWidth": 1
+    },
+    {
+      "order": 35,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/s72x4nap",
+      "id": "35",
+      "name": "tag-text-命名标准",
+      "bbox": [
+        498,
+        666,
+        192,
+        16
+      ],
+      "geometry": "rect",
+      "text": "命名标准",
+      "textPreview": "命名标准",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "命名标准"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "命名标准",
+          "runs": [
+            {
+              "index": 1,
+              "text": "命名标准",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3m94fu18",
+      "id": "36",
+      "name": "tag-目录标准",
+      "bbox": [
+        710.57,
+        660,
+        214.29,
+        29
+      ],
+      "geometry": "roundRect",
+      "fillColor": "rgba(255, 255, 255, 0.86)",
+      "lineColor": "#C7D9F2",
+      "lineWidth": 1
+    },
+    {
+      "order": 37,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a5gbq1or",
+      "id": "37",
+      "name": "tag-text-目录标准",
+      "bbox": [
+        722,
+        666,
+        192,
+        16
+      ],
+      "geometry": "rect",
+      "text": "目录标准",
+      "textPreview": "目录标准",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "目录标准"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "目录标准",
+          "runs": [
+            {
+              "index": 1,
+              "text": "目录标准",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 38,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hoza1gvy",
+      "id": "38",
+      "name": "tag-构件编码",
+      "bbox": [
+        934.86,
+        660,
+        214.29,
+        29
+      ],
+      "geometry": "roundRect",
+      "fillColor": "rgba(255, 255, 255, 0.86)",
+      "lineColor": "#C7D9F2",
+      "lineWidth": 1
+    },
+    {
+      "order": 39,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/s36hcrmh",
+      "id": "39",
+      "name": "tag-text-构件编码",
+      "bbox": [
+        946,
+        666,
+        192,
+        16
+      ],
+      "geometry": "rect",
+      "text": "构件编码",
+      "textPreview": "构件编码",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "构件编码"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "构件编码",
+          "runs": [
+            {
+              "index": 1,
+              "text": "构件编码",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 40,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wval87ed",
+      "id": "40",
+      "name": "tag-资料关联",
+      "bbox": [
+        1159.14,
+        660,
+        214.29,
+        29
+      ],
+      "geometry": "roundRect",
+      "fillColor": "rgba(255, 255, 255, 0.86)",
+      "lineColor": "#C7D9F2",
+      "lineWidth": 1
+    },
+    {
+      "order": 41,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pg3ex0nu",
+      "id": "41",
+      "name": "tag-text-资料关联",
+      "bbox": [
+        1170,
+        666,
+        192,
+        16
+      ],
+      "geometry": "rect",
+      "text": "资料关联",
+      "textPreview": "资料关联",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "资料关联"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "资料关联",
+          "runs": [
+            {
+              "index": 1,
+              "text": "资料关联",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 42,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/epkzupwb",
+      "id": "42",
+      "name": "tag-版本追溯",
+      "bbox": [
+        1383.43,
+        660,
+        214.29,
+        29
+      ],
+      "geometry": "roundRect",
+      "fillColor": "rgba(255, 255, 255, 0.86)",
+      "lineColor": "#C7D9F2",
+      "lineWidth": 1
+    },
+    {
+      "order": 43,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7adsji5s",
+      "id": "43",
+      "name": "tag-text-版本追溯",
+      "bbox": [
+        1394,
+        666,
+        192,
+        16
+      ],
+      "geometry": "rect",
+      "text": "版本追溯",
+      "textPreview": "版本追溯",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "版本追溯"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "版本追溯",
+          "runs": [
+            {
+              "index": 1,
+              "text": "版本追溯",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 44,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/w7mp0bi9",
+      "id": "44",
+      "name": "tag-权限分级",
+      "bbox": [
+        1607.71,
+        660,
+        214.29,
+        29
+      ],
+      "geometry": "roundRect",
+      "fillColor": "rgba(255, 255, 255, 0.86)",
+      "lineColor": "#C7D9F2",
+      "lineWidth": 1
+    },
+    {
+      "order": 45,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/psfil0rq",
+      "id": "45",
+      "name": "tag-text-权限分级",
+      "bbox": [
+        1618,
+        666,
+        192,
+        16
+      ],
+      "geometry": "rect",
+      "text": "权限分级",
+      "textPreview": "权限分级",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "权限分级"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "权限分级",
+          "runs": [
+            {
+              "index": 1,
+              "text": "权限分级",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 46,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/e1w7mp0b",
+      "id": "46",
+      "name": "compact-双向查询",
+      "bbox": [
+        76,
+        725,
+        577.33,
+        92
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#C7D9F2",
+      "lineWidth": 1
+    },
+    {
+      "order": 47,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7mp0bi9s",
+      "id": "47",
+      "name": "compact-title-双向查询",
+      "bbox": [
+        94,
+        742,
+        542,
+        22
+      ],
+      "geometry": "rect",
+      "text": "双向查询",
+      "textPreview": "双向查询",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "双向查询"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "双向查询",
+          "runs": [
+            {
+              "index": 1,
+              "text": "双向查询",
+              "fontSize": 22,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 48,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wfyxobm5",
+      "id": "48",
+      "bbox": [
+        94,
+        772,
+        64,
+        3
+      ],
+      "geometry": "rect",
+      "fillColor": "#1167D8",
+      "lineColor": "#1167D8",
+      "lineWidth": 0
+    },
+    {
+      "order": 49,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/l0rqd4vm",
+      "id": "49",
+      "name": "compact-bullet-双向查询",
+      "bbox": [
+        94,
+        784,
+        542,
+        18
+      ],
+      "geometry": "rect",
+      "text": "点构件查资料，点资料定位构件",
+      "textPreview": "点构件查资料，点资料定位构件",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "点构件查资料，点资料定位构件"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "点构件查资料，点资料定位构件",
+          "runs": [
+            {
+              "index": 1,
+              "text": "点构件查资料，点资料定位构件",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#3F4A5F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 50,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/b2hwfyxo",
+      "id": "50",
+      "name": "compact-质量保障",
+      "bbox": [
+        671.33,
+        725,
+        577.33,
+        92
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F1FAF5",
+      "lineColor": "#C7D9F2",
+      "lineWidth": 1
+    },
+    {
+      "order": 51,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mhk3q5o7",
+      "id": "51",
+      "name": "compact-title-质量保障",
+      "bbox": [
+        690,
+        742,
+        542,
+        22
+      ],
+      "geometry": "rect",
+      "text": "质量保障",
+      "textPreview": "质量保障",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "质量保障"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "质量保障",
+          "runs": [
+            {
+              "index": 1,
+              "text": "质量保障",
+              "fontSize": 22,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 52,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/t83itgfm",
+      "id": "52",
+      "bbox": [
+        690,
+        772,
+        64,
+        3
+      ],
+      "geometry": "rect",
+      "fillColor": "#2E8B57",
+      "lineColor": "#2E8B57",
+      "lineWidth": 0
+    },
+    {
+      "order": 53,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4nap4r65",
+      "id": "53",
+      "name": "compact-bullet-质量保障",
+      "bbox": [
+        690,
+        784,
+        542,
+        18
+      ],
+      "geometry": "rect",
+      "text": "通过自动校验和人工审核保证数据准确性",
+      "textPreview": "通过自动校验和人工审核保证数据准确性",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "通过自动校验和人工审核保证数据准确性"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "通过自动校验和人工审核保证数据准确性",
+          "runs": [
+            {
+              "index": 1,
+              "text": "通过自动校验和人工审核保证数据准确性",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#3F4A5F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 54,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bq1oryts",
+      "id": "54",
+      "name": "compact-合规支撑",
+      "bbox": [
+        1266.67,
+        725,
+        577.33,
+        92
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F0FAFD",
+      "lineColor": "#C7D9F2",
+      "lineWidth": 1
+    },
+    {
+      "order": 55,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m58z25kb",
+      "id": "55",
+      "name": "compact-title-合规支撑",
+      "bbox": [
+        1284,
+        742,
+        542,
+        22
+      ],
+      "geometry": "rect",
+      "text": "合规支撑",
+      "textPreview": "合规支撑",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "合规支撑"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "合规支撑",
+          "runs": [
+            {
+              "index": 1,
+              "text": "合规支撑",
+              "fontSize": 22,
+              "typeface": "PingFang SC",
+              "color": "#0B2F6B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 56,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/twra5gbq",
+      "id": "56",
+      "bbox": [
+        1284,
+        772,
+        64,
+        3
+      ],
+      "geometry": "rect",
+      "fillColor": "#3AB7E8",
+      "lineColor": "#3AB7E8",
+      "lineWidth": 0
+    },
+    {
+      "order": 57,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4byhgn29",
+      "id": "57",
+      "name": "compact-bullet-合规支撑",
+      "bbox": [
+        1284,
+        784,
+        542,
+        18
+      ],
+      "geometry": "rect",
+      "text": "数据结构、过程记录和审计信息满足监管要求",
+      "textPreview": "数据结构、过程记录和审计信息满足监管要求",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据结构、过程记录和审计信息满足监管要求"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据结构、过程记录和审计信息满足监管要求",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据结构、过程记录和审计信息满足监管要求",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#3F4A5F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 58,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bm58z25k",
+      "id": "58",
+      "name": "footer-brand",
+      "bbox": [
+        76,
+        994,
+        166,
+        28
+      ],
+      "geometry": "rect",
+      "text": "卓羽智能 | 数字化交付平台",
+      "textPreview": "卓羽智能 | 数字化交付平台",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "卓羽智能 |"
+          },
+          {
+            "index": 2,
+            "text": "数字化交付平台"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "卓羽智能 | 数字化交付平台",
+          "runs": [
+            {
+              "index": 1,
+              "text": "卓羽智能 | 数字化交付平台",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#7A879B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 59,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m1cfa9w3",
+      "id": "59",
+      "name": "footer-slogan",
+      "bbox": [
+        1578,
+        1000,
+        266,
+        16
+      ],
+      "geometry": "rect",
+      "text": "数据智能助力建筑全生命周期的数字化转型",
+      "textPreview": "数据智能助力建筑全生命周期的数字化转型",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据智能助力建筑全生命周期的数字化转型"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据智能助力建筑全生命周期的数字化转型",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据智能助力建筑全生命周期的数字化转型",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#7A879B"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": []
+}

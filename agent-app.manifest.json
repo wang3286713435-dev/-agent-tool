@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "app_id": "com.zhuoyusmart.bim-content-agent",
+  "app_name": "BIM Content Agent",
+  "package_name": "bim-content-agent",
+  "release_version": "0.2.0",
+  "kind": "master-agent-module",
+  "integration_interface": {
+    "type": "markdown_prompt",
+    "path": "docs/master-agent-operating-prompt.md",
+    "handoff_path": "docs/master-agent-article-module-handoff.md",
+    "api_doc_path": "docs/master-agent-api.md"
+  },
+  "runtime": {
+    "node": ">=20",
+    "default_port": 4017,
+    "start_command": "npm start",
+    "cli_command": "node src/cli.js",
+    "healthcheck": {
+      "status_endpoint": "GET /agent/status",
+      "llm_endpoint": "POST /agent/llm/check",
+      "wechat_endpoint": "POST /agent/wechat/check"
+    }
+  },
+  "knowledge": {
+    "embedded_paths": [
+      "references/brand/PROJECT_CONTEXT.md",
+      "references/brand/DESIGN_SYSTEM.md",
+      "references/brand/WEBSITE_DESIGN_GUIDE.md",
+      "references/company-knowledge"
+    ],
+    "external_paths_allowed": false
+  },
+  "mutable_paths": [
+    ".env",
+    ".env.local",
+    "data",
+    "exports",
+    "dist",
+    ".upgrade"
+  ],
+  "packaging": {
+    "portable_bundle_root": "dist",
+    "include_paths": [
+      "src",
+      "config",
+      "docs",
+      "references",
+      "scripts",
+      "test",
+      "README.md",
+      "package.json",
+      ".env.example",
+      "Dockerfile",
+      ".dockerignore",
+      "agent-app.manifest.json"
+    ],
+    "include_data_by_default": true,
+    "include_exports_by_default": false
+  },
+  "self_upgrade": {
+    "supported": true,
+    "mode": "release_bundle_apply",
+    "backup_dir": ".upgrade/backups",
+    "staging_dir": ".upgrade/staging",
+    "preserve_paths": [
+      ".env",
+      ".env.local",
+      "data",
+      "exports",
+      ".upgrade"
+    ],
+    "upgradeable_paths": [
+      "src",
+      "config",
+      "docs",
+      "references",
+      "scripts",
+      "test",
+      "README.md",
+      "package.json",
+      ".env.example",
+      "Dockerfile",
+      ".dockerignore",
+      "agent-app.manifest.json"
+    ],
+    "restart_required": true
+  }
+}

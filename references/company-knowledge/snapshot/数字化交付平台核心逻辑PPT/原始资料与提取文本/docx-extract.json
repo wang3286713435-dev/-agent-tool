@@ -1,0 +1,308 @@
+[
+  {
+    "type": "paragraph",
+    "index": 0,
+    "style": "Normal",
+    "text": "数字化交付平台的核心逻辑"
+  },
+  {
+    "type": "paragraph",
+    "index": 1,
+    "style": "Normal",
+    "text": "数字化交付的本质是：让正确的人，在正确的时间，获取正确的数据。"
+  },
+  {
+    "type": "paragraph",
+    "index": 2,
+    "style": "Heading 1",
+    "text": "一、总体逻辑：数据进 → 数据管 → 数据用"
+  },
+  {
+    "type": "paragraph",
+    "index": 3,
+    "style": "Normal",
+    "text": "1. 数据进：各参与方（设计、施工、监理）将项目过程中产生的所有数据（模型、图纸、文档、照片、视频等）上传到平台。"
+  },
+  {
+    "type": "paragraph",
+    "index": 4,
+    "style": "Normal",
+    "text": "2. 数据管：平台对数据进行标准化处理、清洗、关联，形成一个统一、可追溯的数字资产库。"
+  },
+  {
+    "type": "paragraph",
+    "index": 5,
+    "style": "Normal",
+    "text": "3. 数据用：授权用户（业主、运维、管理者）在平台上进行查询、分析、决策，并支撑数字孪生驾驶舱等上层应用。"
+  },
+  {
+    "type": "paragraph",
+    "index": 6,
+    "style": "Heading 1",
+    "text": "二、具体业务场景分析"
+  },
+  {
+    "type": "paragraph",
+    "index": 7,
+    "style": "Heading 2",
+    "text": "场景一：数据采集与上传（谁来做？做什么？）"
+  },
+  {
+    "type": "paragraph",
+    "index": 8,
+    "style": "Normal",
+    "text": "角色: 设计工程师、施工员、监理工程师"
+  },
+  {
+    "type": "paragraph",
+    "index": 9,
+    "style": "Normal",
+    "text": "动作:"
+  },
+  {
+    "type": "paragraph",
+    "index": 10,
+    "style": "Normal",
+    "text": "设计工程师: 上传 Revit/Bentley 模型、CAD 图纸、设计说明文档。"
+  },
+  {
+    "type": "paragraph",
+    "index": 11,
+    "style": "Normal",
+    "text": "施工员: 上传现场施工照片、验收记录、材料合格证、设备资料。"
+  },
+  {
+    "type": "paragraph",
+    "index": 12,
+    "style": "Normal",
+    "text": "监理工程师: 上传监理日志、整改通知、验收报告。"
+  },
+  {
+    "type": "paragraph",
+    "index": 13,
+    "style": "Normal",
+    "text": "平台价值:"
+  },
+  {
+    "type": "paragraph",
+    "index": 14,
+    "style": "Normal",
+    "text": "提供统一的上传入口，支持批量上传和断点续传。"
+  },
+  {
+    "type": "paragraph",
+    "index": 15,
+    "style": "Normal",
+    "text": "自动校验文件格式和命名规范。"
+  },
+  {
+    "type": "paragraph",
+    "index": 16,
+    "style": "Normal",
+    "text": "记录上传人、上传时间，形成操作日志。"
+  },
+  {
+    "type": "paragraph",
+    "index": 17,
+    "style": "Heading 2",
+    "text": "场景二：数据处理与治理（平台做什么？）"
+  },
+  {
+    "type": "paragraph",
+    "index": 18,
+    "style": "Normal",
+    "text": "角色: 平台系统（自动）、BIM 工程师（人工）"
+  },
+  {
+    "type": "paragraph",
+    "index": 19,
+    "style": "Normal",
+    "text": "动作:"
+  },
+  {
+    "type": "paragraph",
+    "index": 20,
+    "style": "Normal",
+    "text": "自动: 平台自动解析 BIM 模型，提取构件信息，按深圳标准（SZ-IFC）进行结构化存储。"
+  },
+  {
+    "type": "paragraph",
+    "index": 21,
+    "style": "Normal",
+    "text": "自动: 对上传的文档进行 OCR 识别，提取关键信息。"
+  },
+  {
+    "type": "paragraph",
+    "index": 22,
+    "style": "Normal",
+    "text": "人工: BIM 工程师对解析后的数据进行审核、修正，确保数据准确性。"
+  },
+  {
+    "type": "paragraph",
+    "index": 23,
+    "style": "Normal",
+    "text": "人工: 将施工照片、验收资料与 BIM 模型中的具体构件进行关联。"
+  },
+  {
+    "type": "paragraph",
+    "index": 24,
+    "style": "Normal",
+    "text": "平台价值:"
+  },
+  {
+    "type": "paragraph",
+    "index": 25,
+    "style": "Normal",
+    "text": "将杂乱无章的数据转化为结构化、可查询的数字资产。"
+  },
+  {
+    "type": "paragraph",
+    "index": 26,
+    "style": "Normal",
+    "text": "实现 “点构件查资料，点资料定位构件” 的双向查询。"
+  },
+  {
+    "type": "paragraph",
+    "index": 27,
+    "style": "Normal",
+    "text": "保证数据的合规性，满足政府监管要求。"
+  },
+  {
+    "type": "paragraph",
+    "index": 28,
+    "style": "Heading 2",
+    "text": "场景三：数据应用与查询（用户怎么用？）"
+  },
+  {
+    "type": "paragraph",
+    "index": 29,
+    "style": "Normal",
+    "text": "角色: 业主代表、运维工程师、项目经理"
+  },
+  {
+    "type": "paragraph",
+    "index": 30,
+    "style": "Normal",
+    "text": "动作:"
+  },
+  {
+    "type": "paragraph",
+    "index": 31,
+    "style": "Normal",
+    "text": "业主代表: 通过平台浏览整个建筑的数字模型，查看各专业的设计和施工情况。"
+  },
+  {
+    "type": "paragraph",
+    "index": 32,
+    "style": "Normal",
+    "text": "运维工程师: 在模型中点击一个设备（如水泵），查询其型号、厂家、安装日期、维保记录、操作手册。"
+  },
+  {
+    "type": "paragraph",
+    "index": 33,
+    "style": "Normal",
+    "text": "项目经理: 使用 AI 检索功能，输入 “查东塔 40 层机电设备”，平台自动在模型中高亮显示相关设备并列出信息。"
+  },
+  {
+    "type": "paragraph",
+    "index": 34,
+    "style": "Normal",
+    "text": "所有用户: 通过统一门户登录，在工作台查看待办事项和权限内的数据。"
+  },
+  {
+    "type": "paragraph",
+    "index": 35,
+    "style": "Normal",
+    "text": "平台价值:"
+  },
+  {
+    "type": "paragraph",
+    "index": 36,
+    "style": "Normal",
+    "text": "极大提升数据查询效率，从 “翻图纸” 变为 “点模型”。"
+  },
+  {
+    "type": "paragraph",
+    "index": 37,
+    "style": "Normal",
+    "text": "为运维阶段提供完整、准确的数字档案。"
+  },
+  {
+    "type": "paragraph",
+    "index": 38,
+    "style": "Normal",
+    "text": "为管理者提供决策支持。"
+  },
+  {
+    "type": "paragraph",
+    "index": 39,
+    "style": "Heading 2",
+    "text": "场景四：数据分发与共享（数据怎么给出去？）"
+  },
+  {
+    "type": "paragraph",
+    "index": 40,
+    "style": "Normal",
+    "text": "角色: 平台管理员、政府监管部门、第三方系统"
+  },
+  {
+    "type": "paragraph",
+    "index": 41,
+    "style": "Normal",
+    "text": "动作:"
+  },
+  {
+    "type": "paragraph",
+    "index": 42,
+    "style": "Normal",
+    "text": "平台管理员: 根据需要，提取部分模型和数据（如某个楼层的暖通模型），分发给特定用户或单位。"
+  },
+  {
+    "type": "paragraph",
+    "index": 43,
+    "style": "Normal",
+    "text": "政府监管部门: 通过平台接口，获取项目的合规数据，进行数字化监管。"
+  },
+  {
+    "type": "paragraph",
+    "index": 44,
+    "style": "Normal",
+    "text": "第三方系统: 通过 API 接口，从平台获取数据，用于进度管理、成本控制等系统。"
+  },
+  {
+    "type": "paragraph",
+    "index": 45,
+    "style": "Normal",
+    "text": "平台价值:"
+  },
+  {
+    "type": "paragraph",
+    "index": 46,
+    "style": "Normal",
+    "text": "实现数据的安全、可控共享。"
+  },
+  {
+    "type": "paragraph",
+    "index": 47,
+    "style": "Normal",
+    "text": "支撑数字孪生驾驶舱、智慧工地等上层应用。"
+  },
+  {
+    "type": "paragraph",
+    "index": 48,
+    "style": "Normal",
+    "text": "打通信息孤岛，实现数据价值最大化。"
+  },
+  {
+    "type": "paragraph",
+    "index": 49,
+    "style": "Heading 1",
+    "text": "三、核心价值总结"
+  },
+  {
+    "type": "paragraph",
+    "index": 50,
+    "style": "Normal",
+    "text": "数字化交付平台的核心价值，在于将静态的工程资料，转化为动态的、可交互的、可增值的数字资产，并在设计、施工、运维全生命周期中发挥作用，最终实现降本增效、提升质量、保障安全。"
+  }
+]

@@ -1,0 +1,7 @@
+.env
+.env.local
+dist
+exports
+.upgrade
+node_modules
+.DS_Store

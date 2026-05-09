@@ -1,0 +1,86 @@
+[
+  {
+    "index": 1,
+    "block_index": 33,
+    "relationship_id": "rId4",
+    "source": "word/media/image1.png",
+    "exported_path": "/Users/Weishengsu/dev/zhuoyusmart/项目成果归档/三方融合解决方案PPT制作/素材/大纲内嵌图片/outline-image-01.png"
+  },
+  {
+    "index": 2,
+    "block_index": 35,
+    "relationship_id": "rId5",
+    "source": "word/media/image2.png",
+    "exported_path": "/Users/Weishengsu/dev/zhuoyusmart/项目成果归档/三方融合解决方案PPT制作/素材/大纲内嵌图片/outline-image-02.png"
+  },
+  {
+    "index": 3,
+    "block_index": 37,
+    "relationship_id": "rId6",
+    "source": "word/media/image3.png",
+    "exported_path": "/Users/Weishengsu/dev/zhuoyusmart/项目成果归档/三方融合解决方案PPT制作/素材/大纲内嵌图片/outline-image-03.png"
+  },
+  {
+    "index": 4,
+    "block_index": 39,
+    "relationship_id": "rId7",
+    "source": "word/media/image4.png",
+    "exported_path": "/Users/Weishengsu/dev/zhuoyusmart/项目成果归档/三方融合解决方案PPT制作/素材/大纲内嵌图片/outline-image-04.png"
+  },
+  {
+    "index": 5,
+    "block_index": 41,
+    "relationship_id": "rId8",
+    "source": "word/media/image5.png",
+    "exported_path": "/Users/Weishengsu/dev/zhuoyusmart/项目成果归档/三方融合解决方案PPT制作/素材/大纲内嵌图片/outline-image-05.png"
+  },
+  {
+    "index": 6,
+    "block_index": 47,
+    "relationship_id": "rId9",
+    "source": "word/media/image6.png",
+    "exported_path": "/Users/Weishengsu/dev/zhuoyusmart/项目成果归档/三方融合解决方案PPT制作/素材/大纲内嵌图片/outline-image-06.png"
+  },
+  {
+    "index": 7,
+    "block_index": 49,
+    "relationship_id": "rId10",
+    "source": "word/media/image7.png",
+    "exported_path": "/Users/Weishengsu/dev/zhuoyusmart/项目成果归档/三方融合解决方案PPT制作/素材/大纲内嵌图片/outline-image-07.png"
+  },
+  {
+    "index": 8,
+    "block_index": 51,
+    "relationship_id": "rId11",
+    "source": "word/media/image8.png",
+    "exported_path": "/Users/Weishengsu/dev/zhuoyusmart/项目成果归档/三方融合解决方案PPT制作/素材/大纲内嵌图片/outline-image-08.png"
+  },
+  {
+    "index": 9,
+    "block_index": 53,
+    "relationship_id": "rId12",
+    "source": "word/media/image9.png",
+    "exported_path": "/Users/Weishengsu/dev/zhuoyusmart/项目成果归档/三方融合解决方案PPT制作/素材/大纲内嵌图片/outline-image-09.png"
+  },
+  {
+    "index": 10,
+    "block_index": 55,
+    "relationship_id": "rId13",
+    "source": "word/media/image10.png",
+    "exported_path": "/Users/Weishengsu/dev/zhuoyusmart/项目成果归档/三方融合解决方案PPT制作/素材/大纲内嵌图片/outline-image-10.png"
+  },
+  {
+    "index": 11,
+    "block_index": 57,
+    "relationship_id": "rId14",
+    "source": "word/media/image11.png",
+    "exported_path": "/Users/Weishengsu/dev/zhuoyusmart/项目成果归档/三方融合解决方案PPT制作/素材/大纲内嵌图片/outline-image-11.png"
+  },
+  {
+    "index": 12,
+    "block_index": 59,
+    "relationship_id": "rId15",
+    "source": "word/media/image12.png",
+    "exported_path": "/Users/Weishengsu/dev/zhuoyusmart/项目成果归档/三方融合解决方案PPT制作/素材/大纲内嵌图片/outline-image-12.png"
+  }
+]

@@ -1,0 +1,8098 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/val87ed8",
+    "id": "val87ed8",
+    "slide": 5,
+    "layoutId": "/ppt/slideLayouts/slideLayout2.xml",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt",
+      "PingFang SC"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "/ppt/slideLayouts/slideLayout2.xml",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "/ppt/slideMasters/slideMaster1.xml",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/8z25kb6x",
+      "id": "243",
+      "name": "interior-bg",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image5.png",
+        "contentType": "image/png",
+        "byteLength": 737535
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image5.png",
+        "contentType": "image/png",
+        "byteLength": 737535
+      }
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qtcj6tov",
+      "id": "2",
+      "name": "page-bg",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(255, 255, 255, 0.68)",
+      "lineColor": "rgba(255, 255, 255, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/je9cvixc",
+      "id": "3",
+      "name": "top-wash",
+      "bbox": [
+        0,
+        0,
+        1920,
+        160
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(18, 103, 216, 0.08)",
+      "lineColor": "rgba(255, 255, 255, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/87ed8bat",
+      "id": "4",
+      "name": "reading-wash",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(255, 255, 255, 0.12)",
+      "lineColor": "rgba(255, 255, 255, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xs72x4na",
+      "id": "5",
+      "name": "bottom-tech-wash",
+      "bbox": [
+        0,
+        840,
+        1920,
+        240
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(18, 103, 216, 0.035)",
+      "lineColor": "rgba(18, 103, 216, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q1orytsv",
+      "id": "6",
+      "name": "left-rule",
+      "bbox": [
+        0,
+        0,
+        8,
+        1080
+      ],
+      "geometry": "rect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fmlkjm1c",
+      "id": "7",
+      "name": "slide-title",
+      "bbox": [
+        72,
+        48,
+        1320,
+        44
+      ],
+      "geometry": "rect",
+      "text": "总体功能架构",
+      "textPreview": "总体功能架构",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "总体功能架构"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "总体功能架构",
+          "runs": [
+            {
+              "index": 1,
+              "text": "总体功能架构",
+              "fontSize": 43,
+              "typeface": "PingFang SC",
+              "color": "#1D2738",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8jqh0fep",
+      "id": "8",
+      "name": "title-rule",
+      "bbox": [
+        72,
+        102,
+        112,
+        5
+      ],
+      "geometry": "rect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x4nap4r6",
+      "id": "9",
+      "name": "empty-subtitle",
+      "bbox": [
+        72,
+        116,
+        1,
+        1
+      ],
+      "geometry": "rect",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      }
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1w7mp0bi",
+      "id": "10",
+      "name": "header-brand",
+      "bbox": [
+        1420,
+        62,
+        420,
+        18
+      ],
+      "geometry": "rect",
+      "text": "卓羽智能 | C塔建设整体方案",
+      "textPreview": "卓羽智能 | C塔建设整体方案",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "卓羽智能 | C塔建设整体方案"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "卓羽智能 | C塔建设整体方案",
+          "runs": [
+            {
+              "index": 1,
+              "text": "卓羽智能 | C塔建设整体方案",
+              "fontSize": 17,
+              "typeface": "PingFang SC",
+              "color": "#75839A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8bat47y1",
+      "id": "11",
+      "bbox": [
+        72,
+        1026,
+        144,
+        16
+      ],
+      "geometry": "rect",
+      "text": "建筑数字技术服务商",
+      "textPreview": "建筑数字技术服务商",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "建筑数字技术服务商"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "建筑数字技术服务商",
+          "runs": [
+            {
+              "index": 1,
+              "text": "建筑数字技术服务商",
+              "fontSize": 16,
+              "typeface": "PingFang SC",
+              "color": "#75839A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jqh0fepk",
+      "id": "12",
+      "bbox": [
+        1538,
+        1026,
+        304,
+        16
+      ],
+      "geometry": "rect",
+      "text": "数据智能助力建筑全生命周期的数字化转型",
+      "textPreview": "数据智能助力建筑全生命周期的数字化转型",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据智能助力建筑全生命周期的数字化转型"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据智能助力建筑全生命周期的数字化转型",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据智能助力建筑全生命周期的数字化转型",
+              "fontSize": 16,
+              "typeface": "PingFang SC",
+              "color": "#75839A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q5o7qpg3",
+      "id": "13",
+      "bbox": [
+        430,
+        110,
+        180,
+        18
+      ],
+      "geometry": "rect",
+      "text": "运营用户",
+      "textPreview": "运营用户",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "运营用户"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "运营用户",
+          "runs": [
+            {
+              "index": 1,
+              "text": "运营用户",
+              "fontSize": 18,
+              "typeface": "PingFang SC",
+              "color": "#1D2738"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/18jqh0fe",
+      "id": "14",
+      "bbox": [
+        1220,
+        110,
+        180,
+        18
+      ],
+      "geometry": "rect",
+      "text": "公司用户",
+      "textPreview": "公司用户",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "公司用户"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "公司用户",
+          "runs": [
+            {
+              "index": 1,
+              "text": "公司用户",
+              "fontSize": 18,
+              "typeface": "PingFang SC",
+              "color": "#1D2738"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8nqxs72x",
+      "id": "15",
+      "bbox": [
+        1420,
+        110,
+        180,
+        18
+      ],
+      "geometry": "rect",
+      "text": "C端用户",
+      "textPreview": "C端用户",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "C端用户"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "C端用户",
+          "runs": [
+            {
+              "index": 1,
+              "text": "C端用户",
+              "fontSize": 18,
+              "typeface": "PingFang SC",
+              "color": "#1D2738"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/j2t83itg",
+      "id": "16",
+      "name": "frame-运营管理",
+      "bbox": [
+        70,
+        212,
+        120,
+        54
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#EFF4FB",
+      "lineColor": "#CFDDF0",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qh0fepkz",
+      "id": "17",
+      "bbox": [
+        80,
+        230,
+        100,
+        20
+      ],
+      "geometry": "rect",
+      "text": "运营管理",
+      "textPreview": "运营管理",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "运营管理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "运营管理",
+          "runs": [
+            {
+              "index": 1,
+              "text": "运营管理",
+              "fontSize": 18,
+              "typeface": "PingFang SC",
+              "color": "#46556B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1cfa9w3m",
+      "id": "18",
+      "name": "mini-资源管理",
+      "bbox": [
+        78,
+        334,
+        104,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#A9CCFF",
+      "lineColor": "#A9CCFF",
+      "lineWidth": 1
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/crmhk3q5",
+      "id": "19",
+      "name": "mini-text-资源管理",
+      "bbox": [
+        86,
+        350,
+        88,
+        16
+      ],
+      "geometry": "rect",
+      "text": "资源管理",
+      "textPreview": "资源管理",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "资源管理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "资源管理",
+          "runs": [
+            {
+              "index": 1,
+              "text": "资源管理",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sfil0rqd",
+      "id": "20",
+      "name": "mini-隔离",
+      "bbox": [
+        78,
+        426,
+        104,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#A9CCFF",
+      "lineColor": "#A9CCFF",
+      "lineWidth": 1
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/h0fepkzu",
+      "id": "21",
+      "name": "mini-text-隔离",
+      "bbox": [
+        86,
+        442,
+        88,
+        16
+      ],
+      "geometry": "rect",
+      "text": "隔离",
+      "textPreview": "隔离",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "隔离"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "隔离",
+          "runs": [
+            {
+              "index": 1,
+              "text": "隔离",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a9w3m94f",
+      "id": "22",
+      "name": "mini-容器调度",
+      "bbox": [
+        78,
+        518,
+        104,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#A9CCFF",
+      "lineColor": "#A9CCFF",
+      "lineWidth": 1
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zupwb2hw",
+      "id": "23",
+      "name": "mini-text-容器调度",
+      "bbox": [
+        86,
+        534,
+        88,
+        16
+      ],
+      "geometry": "rect",
+      "text": "容器调度",
+      "textPreview": "容器调度",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "容器调度"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "容器调度",
+          "runs": [
+            {
+              "index": 1,
+              "text": "容器调度",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/orytsvu9",
+      "id": "24",
+      "name": "mini-运行监控",
+      "bbox": [
+        78,
+        610,
+        104,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#A9CCFF",
+      "lineColor": "#A9CCFF",
+      "lineWidth": 1
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hcrmhk3q",
+      "id": "25",
+      "name": "mini-text-运行监控",
+      "bbox": [
+        86,
+        626,
+        88,
+        16
+      ],
+      "geometry": "rect",
+      "text": "运行监控",
+      "textPreview": "运行监控",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "运行监控"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "运行监控",
+          "runs": [
+            {
+              "index": 1,
+              "text": "运行监控",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/al87ed8b",
+      "id": "26",
+      "name": "mini-运营分析",
+      "bbox": [
+        78,
+        702,
+        104,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#A9CCFF",
+      "lineColor": "#A9CCFF",
+      "lineWidth": 1
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z61032ls",
+      "id": "27",
+      "name": "mini-text-运营分析",
+      "bbox": [
+        86,
+        718,
+        88,
+        16
+      ],
+      "geometry": "rect",
+      "text": "运营分析",
+      "textPreview": "运营分析",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "运营分析"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "运营分析",
+          "runs": [
+            {
+              "index": 1,
+              "text": "运营分析",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/oza1gvy9",
+      "id": "28",
+      "name": "frame-安全防护",
+      "bbox": [
+        1710,
+        212,
+        120,
+        54
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#EFF4FB",
+      "lineColor": "#CFDDF0",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hk3q5o7q",
+      "id": "29",
+      "bbox": [
+        1720,
+        230,
+        100,
+        20
+      ],
+      "geometry": "rect",
+      "text": "安全防护",
+      "textPreview": "安全防护",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "安全防护"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "安全防护",
+          "runs": [
+            {
+              "index": 1,
+              "text": "安全防护",
+              "fontSize": 18,
+              "typeface": "PingFang SC",
+              "color": "#46556B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7mp0bi9s",
+      "id": "30",
+      "name": "mini-身份鉴别",
+      "bbox": [
+        1718,
+        302,
+        104,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#A9CCFF",
+      "lineColor": "#A9CCFF",
+      "lineWidth": 1
+    },
+    {
+      "order": 31,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/e1w7mp0b",
+      "id": "31",
+      "name": "mini-text-身份鉴别",
+      "bbox": [
+        1726,
+        318,
+        88,
+        16
+      ],
+      "geometry": "rect",
+      "text": "身份鉴别",
+      "textPreview": "身份鉴别",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "身份鉴别"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "身份鉴别",
+          "runs": [
+            {
+              "index": 1,
+              "text": "身份鉴别",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/psfil0rq",
+      "id": "32",
+      "name": "mini-访问控制",
+      "bbox": [
+        1718,
+        384,
+        104,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#A9CCFF",
+      "lineColor": "#A9CCFF",
+      "lineWidth": 1
+    },
+    {
+      "order": 33,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/w7mp0bi9",
+      "id": "33",
+      "name": "mini-text-访问控制",
+      "bbox": [
+        1726,
+        400,
+        88,
+        16
+      ],
+      "geometry": "rect",
+      "text": "访问控制",
+      "textPreview": "访问控制",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "访问控制"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "访问控制",
+          "runs": [
+            {
+              "index": 1,
+              "text": "访问控制",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7adsji5s",
+      "id": "34",
+      "name": "mini-入侵防范",
+      "bbox": [
+        1718,
+        466,
+        104,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#A9CCFF",
+      "lineColor": "#A9CCFF",
+      "lineWidth": 1
+    },
+    {
+      "order": 35,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/epkzupwb",
+      "id": "35",
+      "name": "mini-text-入侵防范",
+      "bbox": [
+        1726,
+        482,
+        88,
+        16
+      ],
+      "geometry": "rect",
+      "text": "入侵防范",
+      "textPreview": "入侵防范",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "入侵防范"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "入侵防范",
+          "runs": [
+            {
+              "index": 1,
+              "text": "入侵防范",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pg3ex0nu",
+      "id": "36",
+      "name": "mini-数据保密",
+      "bbox": [
+        1718,
+        548,
+        104,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#A9CCFF",
+      "lineColor": "#A9CCFF",
+      "lineWidth": 1
+    },
+    {
+      "order": 37,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wval87ed",
+      "id": "37",
+      "name": "mini-text-数据保密",
+      "bbox": [
+        1726,
+        564,
+        88,
+        16
+      ],
+      "geometry": "rect",
+      "text": "数据保密",
+      "textPreview": "数据保密",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据保密"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据保密",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据保密",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 38,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/36hcrmhk",
+      "id": "38",
+      "name": "mini-故障恢复",
+      "bbox": [
+        1718,
+        630,
+        104,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#A9CCFF",
+      "lineColor": "#A9CCFF",
+      "lineWidth": 1
+    },
+    {
+      "order": 39,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/eloj2t83",
+      "id": "39",
+      "name": "mini-text-故障恢复",
+      "bbox": [
+        1726,
+        646,
+        88,
+        16
+      ],
+      "geometry": "rect",
+      "text": "故障恢复",
+      "textPreview": "故障恢复",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "故障恢复"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "故障恢复",
+          "runs": [
+            {
+              "index": 1,
+              "text": "故障恢复",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 40,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yhgn29gr",
+      "id": "40",
+      "name": "mini-安全审计",
+      "bbox": [
+        1718,
+        712,
+        104,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#A9CCFF",
+      "lineColor": "#A9CCFF",
+      "lineWidth": 1
+    },
+    {
+      "order": 41,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/n29gr2p8",
+      "id": "41",
+      "name": "mini-text-安全审计",
+      "bbox": [
+        1726,
+        728,
+        88,
+        16
+      ],
+      "geometry": "rect",
+      "text": "安全审计",
+      "textPreview": "安全审计",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "安全审计"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "安全审计",
+          "runs": [
+            {
+              "index": 1,
+              "text": "安全审计",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#173A63",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 42,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gn29gr2p",
+      "id": "42",
+      "bbox": [
+        210,
+        176,
+        1460,
+        760
+      ],
+      "geometry": "roundRect",
+      "fillColor": "rgba(255, 255, 255, 0.82)",
+      "lineColor": "#BFD3EE",
+      "lineWidth": 1
+    },
+    {
+      "order": 43,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/58z25kb6",
+      "id": "43",
+      "bbox": [
+        240,
+        272,
+        1392,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(18, 103, 216, 0.06)",
+      "lineColor": "rgba(18, 103, 216, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 44,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/y90je9cv",
+      "id": "44",
+      "bbox": [
+        240,
+        488,
+        1392,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(18, 103, 216, 0.06)",
+      "lineColor": "rgba(18, 103, 216, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 45,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nuxc3ylc",
+      "id": "45",
+      "bbox": [
+        240,
+        616,
+        1392,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(18, 103, 216, 0.06)",
+      "lineColor": "rgba(18, 103, 216, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 46,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gbq1oryt",
+      "id": "46",
+      "bbox": [
+        240,
+        760,
+        1392,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(18, 103, 216, 0.06)",
+      "lineColor": "rgba(18, 103, 216, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 47,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5wjudg7a",
+      "id": "47",
+      "bbox": [
+        240,
+        888,
+        1392,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(18, 103, 216, 0.06)",
+      "lineColor": "rgba(18, 103, 216, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 48,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u54zidon",
+      "id": "48",
+      "bbox": [
+        230,
+        214,
+        80,
+        20
+      ],
+      "geometry": "rect",
+      "text": "访问层",
+      "textPreview": "访问层",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "访问层"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "访问层",
+          "runs": [
+            {
+              "index": 1,
+              "text": "访问层",
+              "fontSize": 20,
+              "typeface": "PingFang SC",
+              "color": "#46556B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 49,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nqxs72x4",
+      "id": "49",
+      "name": "mini-驾驶舱",
+      "bbox": [
+        318,
+        208,
+        180,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 50,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/donyd0z6",
+      "id": "50",
+      "name": "mini-text-驾驶舱",
+      "bbox": [
+        326,
+        224,
+        164,
+        16
+      ],
+      "geometry": "rect",
+      "text": "驾驶舱",
+      "textPreview": "驾驶舱",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "驾驶舱"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "驾驶舱",
+          "runs": [
+            {
+              "index": 1,
+              "text": "驾驶舱",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 51,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/k3q5o7qp",
+      "id": "51",
+      "name": "mini-WEB端",
+      "bbox": [
+        544,
+        208,
+        180,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 52,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vixczed8",
+      "id": "52",
+      "name": "mini-text-WEB端",
+      "bbox": [
+        552,
+        224,
+        164,
+        16
+      ],
+      "geometry": "rect",
+      "text": "WEB端",
+      "textPreview": "WEB端",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "WEB端"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "WEB端",
+          "runs": [
+            {
+              "index": 1,
+              "text": "WEB端",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 53,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2x4nap4r",
+      "id": "53",
+      "name": "mini-APP端",
+      "bbox": [
+        770,
+        208,
+        180,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 54,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dcbulwva",
+      "id": "54",
+      "name": "mini-text-APP端",
+      "bbox": [
+        778,
+        224,
+        164,
+        16
+      ],
+      "geometry": "rect",
+      "text": "APP端",
+      "textPreview": "APP端",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "APP端"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "APP端",
+          "runs": [
+            {
+              "index": 1,
+              "text": "APP端",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 55,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kre1w7mp",
+      "id": "55",
+      "name": "mini-小程序",
+      "bbox": [
+        996,
+        208,
+        180,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 56,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/val87ed8",
+      "id": "56",
+      "name": "mini-text-小程序",
+      "bbox": [
+        1004,
+        224,
+        164,
+        16
+      ],
+      "geometry": "rect",
+      "text": "小程序",
+      "textPreview": "小程序",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "小程序"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "小程序",
+          "runs": [
+            {
+              "index": 1,
+              "text": "小程序",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 57,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6psfil0r",
+      "id": "57",
+      "name": "mini-APP端",
+      "bbox": [
+        1222,
+        208,
+        180,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 58,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d8bat47y",
+      "id": "58",
+      "name": "mini-text-APP端",
+      "bbox": [
+        1230,
+        224,
+        164,
+        16
+      ],
+      "geometry": "rect",
+      "text": "APP端",
+      "textPreview": "APP端",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "APP端"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "APP端",
+          "runs": [
+            {
+              "index": 1,
+              "text": "APP端",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 59,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/knih4byh",
+      "id": "59",
+      "name": "mini-WEB端",
+      "bbox": [
+        1448,
+        208,
+        180,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 60,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wjudg7ad",
+      "id": "60",
+      "name": "mini-text-WEB端",
+      "bbox": [
+        1456,
+        224,
+        164,
+        16
+      ],
+      "geometry": "rect",
+      "text": "WEB端",
+      "textPreview": "WEB端",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "WEB端"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "WEB端",
+          "runs": [
+            {
+              "index": 1,
+              "text": "WEB端",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 61,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/p4r65wju",
+      "id": "61",
+      "bbox": [
+        232,
+        350,
+        80,
+        40
+      ],
+      "geometry": "rect",
+      "text": "业务\n应用层",
+      "textPreview": "业务 | 应用层",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "业务"
+          },
+          {
+            "index": 2,
+            "text": "应用层"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "业务",
+          "runs": [
+            {
+              "index": 1,
+              "text": "业务",
+              "fontSize": 20,
+              "typeface": "PingFang SC",
+              "color": "#46556B",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "应用层",
+          "runs": [
+            {
+              "index": 1,
+              "text": "应用层",
+              "fontSize": 20,
+              "typeface": "PingFang SC",
+              "color": "#46556B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 62,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ed8v6psf",
+      "id": "62",
+      "name": "frame-智慧安防感知",
+      "bbox": [
+        318,
+        286,
+        146,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#EEF7E8",
+      "lineColor": "#DAE7CF",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 63,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7y1kre1w",
+      "id": "63",
+      "bbox": [
+        328,
+        302,
+        128,
+        16
+      ],
+      "geometry": "rect",
+      "text": "智慧安防感知",
+      "textPreview": "智慧安防感知",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "智慧安防感知"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "智慧安防感知",
+          "runs": [
+            {
+              "index": 1,
+              "text": "智慧安防感知",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#1D2738"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 64,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0bi9s36h",
+      "id": "64",
+      "name": "mini-安防监控",
+      "bbox": [
+        328,
+        340,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 65,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pwb2hwfy",
+      "id": "65",
+      "name": "mini-text-安防监控",
+      "bbox": [
+        336,
+        350,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "安防监控",
+      "textPreview": "安防监控",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "安防监控"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "安防监控",
+          "runs": [
+            {
+              "index": 1,
+              "text": "安防监控",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 66,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/i5sneloj",
+      "id": "66",
+      "name": "mini-告警处置",
+      "bbox": [
+        328,
+        380,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 67,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7qpg3ex0",
+      "id": "67",
+      "name": "mini-text-告警处置",
+      "bbox": [
+        336,
+        390,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "告警处置",
+      "textPreview": "告警处置",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "告警处置"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "告警处置",
+          "runs": [
+            {
+              "index": 1,
+              "text": "告警处置",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 68,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0z61032l",
+      "id": "68",
+      "name": "mini-。。。",
+      "bbox": [
+        328,
+        420,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 69,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pkzupwb2",
+      "id": "69",
+      "name": "mini-text-。。。",
+      "bbox": [
+        336,
+        430,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "。。。",
+      "textPreview": "。。。",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "。。。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "。。。",
+          "runs": [
+            {
+              "index": 1,
+              "text": "。。。",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 70,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/je9cvixc",
+      "id": "70",
+      "name": "frame-智慧立体交通",
+      "bbox": [
+        482,
+        286,
+        146,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#EEF7E8",
+      "lineColor": "#DAE7CF",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 71,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qtcj6tov",
+      "id": "71",
+      "bbox": [
+        492,
+        302,
+        128,
+        16
+      ],
+      "geometry": "rect",
+      "text": "智慧立体交通",
+      "textPreview": "智慧立体交通",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "智慧立体交通"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "智慧立体交通",
+          "runs": [
+            {
+              "index": 1,
+              "text": "智慧立体交通",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#1D2738"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 72,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1gvy90je",
+      "id": "72",
+      "name": "mini-无感通行",
+      "bbox": [
+        492,
+        340,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 73,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8z25kb6x",
+      "id": "73",
+      "name": "mini-text-无感通行",
+      "bbox": [
+        500,
+        350,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "无感通行",
+      "textPreview": "无感通行",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "无感通行"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "无感通行",
+          "runs": [
+            {
+              "index": 1,
+              "text": "无感通行",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 74,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fmlkjm1c",
+      "id": "74",
+      "name": "mini-充电管理",
+      "bbox": [
+        492,
+        380,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 75,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q1orytsv",
+      "id": "75",
+      "name": "mini-text-充电管理",
+      "bbox": [
+        500,
+        390,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "充电管理",
+      "textPreview": "充电管理",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "充电管理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "充电管理",
+          "runs": [
+            {
+              "index": 1,
+              "text": "充电管理",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 76,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xs72x4na",
+      "id": "76",
+      "name": "mini-。。。",
+      "bbox": [
+        492,
+        420,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 77,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/87ed8bat",
+      "id": "77",
+      "name": "mini-text-。。。",
+      "bbox": [
+        500,
+        430,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "。。。",
+      "textPreview": "。。。",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "。。。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "。。。",
+          "runs": [
+            {
+              "index": 1,
+              "text": "。。。",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 78,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fyxobm58",
+      "id": "78",
+      "name": "frame-智慧设施设备",
+      "bbox": [
+        646,
+        286,
+        146,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#EEF7E8",
+      "lineColor": "#DAE7CF",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 79,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qd4vmtwr",
+      "id": "79",
+      "bbox": [
+        656,
+        302,
+        128,
+        16
+      ],
+      "geometry": "rect",
+      "text": "智慧设施设备",
+      "textPreview": "智慧设施设备",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "智慧设施设备"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "智慧设施设备",
+          "runs": [
+            {
+              "index": 1,
+              "text": "智慧设施设备",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#1D2738"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 80,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a9w3m94f",
+      "id": "80",
+      "name": "mini-智能巡检",
+      "bbox": [
+        656,
+        340,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 81,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zupwb2hw",
+      "id": "81",
+      "name": "mini-text-智能巡检",
+      "bbox": [
+        664,
+        350,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "智能巡检",
+      "textPreview": "智能巡检",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "智能巡检"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "智能巡检",
+          "runs": [
+            {
+              "index": 1,
+              "text": "智能巡检",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 82,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sfil0rqd",
+      "id": "82",
+      "name": "mini-智能工单",
+      "bbox": [
+        656,
+        380,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 83,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/h0fepkzu",
+      "id": "83",
+      "name": "mini-text-智能工单",
+      "bbox": [
+        664,
+        390,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "智能工单",
+      "textPreview": "智能工单",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "智能工单"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "智能工单",
+          "runs": [
+            {
+              "index": 1,
+              "text": "智能工单",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 84,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/al87ed8b",
+      "id": "84",
+      "name": "mini-。。。",
+      "bbox": [
+        656,
+        420,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 85,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z61032ls",
+      "id": "85",
+      "name": "mini-text-。。。",
+      "bbox": [
+        664,
+        430,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "。。。",
+      "textPreview": "。。。",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "。。。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "。。。",
+          "runs": [
+            {
+              "index": 1,
+              "text": "。。。",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 86,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/orytsvu9",
+      "id": "86",
+      "name": "frame-智慧能碳",
+      "bbox": [
+        810,
+        286,
+        146,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#EEF7E8",
+      "lineColor": "#DAE7CF",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 87,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hcrmhk3q",
+      "id": "87",
+      "bbox": [
+        820,
+        302,
+        128,
+        16
+      ],
+      "geometry": "rect",
+      "text": "智慧能碳",
+      "textPreview": "智慧能碳",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "智慧能碳"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "智慧能碳",
+          "runs": [
+            {
+              "index": 1,
+              "text": "智慧能碳",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#1D2738"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 88,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6xkf6dcb",
+      "id": "88",
+      "name": "mini-能源计量",
+      "bbox": [
+        820,
+        340,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 89,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zed8v6ps",
+      "id": "89",
+      "name": "mini-text-能源计量",
+      "bbox": [
+        828,
+        350,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "能源计量",
+      "textPreview": "能源计量",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "能源计量"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "能源计量",
+          "runs": [
+            {
+              "index": 1,
+              "text": "能源计量",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 90,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pg3ex0nu",
+      "id": "90",
+      "name": "mini-碳资产管理",
+      "bbox": [
+        820,
+        380,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 91,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wval87ed",
+      "id": "91",
+      "name": "mini-text-碳资产管理",
+      "bbox": [
+        828,
+        390,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "碳资产管理",
+      "textPreview": "碳资产管理",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "碳资产管理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "碳资产管理",
+          "runs": [
+            {
+              "index": 1,
+              "text": "碳资产管理",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 92,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7adsji5s",
+      "id": "92",
+      "name": "mini-。。。",
+      "bbox": [
+        820,
+        420,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 93,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/epkzupwb",
+      "id": "93",
+      "name": "mini-text-。。。",
+      "bbox": [
+        828,
+        430,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "。。。",
+      "textPreview": "。。。",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "。。。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "。。。",
+          "runs": [
+            {
+              "index": 1,
+              "text": "。。。",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 94,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/psfil0rq",
+      "id": "94",
+      "name": "frame-智慧应急",
+      "bbox": [
+        974,
+        286,
+        146,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#EEF7E8",
+      "lineColor": "#DAE7CF",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 95,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/w7mp0bi9",
+      "id": "95",
+      "bbox": [
+        984,
+        302,
+        128,
+        16
+      ],
+      "geometry": "rect",
+      "text": "智慧应急",
+      "textPreview": "智慧应急",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "智慧应急"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "智慧应急",
+          "runs": [
+            {
+              "index": 1,
+              "text": "智慧应急",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#1D2738"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 96,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7mp0bi9s",
+      "id": "96",
+      "name": "mini-智能预案",
+      "bbox": [
+        984,
+        340,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 97,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/e1w7mp0b",
+      "id": "97",
+      "name": "mini-text-智能预案",
+      "bbox": [
+        992,
+        350,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "智能预案",
+      "textPreview": "智能预案",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "智能预案"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "智能预案",
+          "runs": [
+            {
+              "index": 1,
+              "text": "智能预案",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 98,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/l0rqd4vm",
+      "id": "98",
+      "name": "mini-智能协同",
+      "bbox": [
+        984,
+        380,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 99,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wfyxobm5",
+      "id": "99",
+      "name": "mini-text-智能协同",
+      "bbox": [
+        992,
+        390,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "智能协同",
+      "textPreview": "智能协同",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "智能协同"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "智能协同",
+          "runs": [
+            {
+              "index": 1,
+              "text": "智能协同",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 100,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1gvy90je",
+      "id": "100",
+      "name": "mini-。。。",
+      "bbox": [
+        984,
+        420,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 101,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8z25kb6x",
+      "id": "101",
+      "name": "mini-text-。。。",
+      "bbox": [
+        992,
+        430,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "。。。",
+      "textPreview": "。。。",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "。。。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "。。。",
+          "runs": [
+            {
+              "index": 1,
+              "text": "。。。",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 102,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/je9cvixc",
+      "id": "102",
+      "name": "frame-智慧风险",
+      "bbox": [
+        1138,
+        286,
+        146,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#EEF7E8",
+      "lineColor": "#DAE7CF",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 103,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qtcj6tov",
+      "id": "103",
+      "bbox": [
+        1148,
+        302,
+        128,
+        16
+      ],
+      "geometry": "rect",
+      "text": "智慧风险",
+      "textPreview": "智慧风险",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "智慧风险"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "智慧风险",
+          "runs": [
+            {
+              "index": 1,
+              "text": "智慧风险",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#1D2738"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 104,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xs72x4na",
+      "id": "104",
+      "name": "mini-风险监测",
+      "bbox": [
+        1148,
+        340,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 105,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/87ed8bat",
+      "id": "105",
+      "name": "mini-text-风险监测",
+      "bbox": [
+        1156,
+        350,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "风险监测",
+      "textPreview": "风险监测",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "风险监测"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "风险监测",
+          "runs": [
+            {
+              "index": 1,
+              "text": "风险监测",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 106,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fmlkjm1c",
+      "id": "106",
+      "name": "mini-风险感知",
+      "bbox": [
+        1148,
+        380,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 107,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q1orytsv",
+      "id": "107",
+      "name": "mini-text-风险感知",
+      "bbox": [
+        1156,
+        390,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "风险感知",
+      "textPreview": "风险感知",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "风险感知"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "风险感知",
+          "runs": [
+            {
+              "index": 1,
+              "text": "风险感知",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 108,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x4nap4r6",
+      "id": "108",
+      "name": "mini-。。。",
+      "bbox": [
+        1148,
+        420,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 109,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8jqh0fep",
+      "id": "109",
+      "name": "mini-text-。。。",
+      "bbox": [
+        1156,
+        430,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "。。。",
+      "textPreview": "。。。",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "。。。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "。。。",
+          "runs": [
+            {
+              "index": 1,
+              "text": "。。。",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 110,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2t83itgf",
+      "id": "110",
+      "name": "frame-企业服务",
+      "bbox": [
+        1302,
+        286,
+        146,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#EEF7E8",
+      "lineColor": "#DAE7CF",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 111,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/re1w7mp0",
+      "id": "111",
+      "bbox": [
+        1312,
+        302,
+        128,
+        16
+      ],
+      "geometry": "rect",
+      "text": "企业服务",
+      "textPreview": "企业服务",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "企业服务"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "企业服务",
+          "runs": [
+            {
+              "index": 1,
+              "text": "企业服务",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#1D2738"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 112,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kzupwb2h",
+      "id": "112",
+      "name": "mini-租招商租赁",
+      "bbox": [
+        1312,
+        340,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 113,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9knih4by",
+      "id": "113",
+      "name": "mini-text-租招商租赁",
+      "bbox": [
+        1320,
+        350,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "租招商租赁",
+      "textPreview": "租招商租赁",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "租招商租赁"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "租招商租赁",
+          "runs": [
+            {
+              "index": 1,
+              "text": "租招商租赁",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 114,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/25kb6xkf",
+      "id": "114",
+      "name": "mini-报事报修",
+      "bbox": [
+        1312,
+        380,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 115,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rqd4vmtw",
+      "id": "115",
+      "name": "mini-text-报事报修",
+      "bbox": [
+        1320,
+        390,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "报事报修",
+      "textPreview": "报事报修",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "报事报修"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "报事报修",
+          "runs": [
+            {
+              "index": 1,
+              "text": "报事报修",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 116,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kb6xkf6d",
+      "id": "116",
+      "name": "mini-。。。",
+      "bbox": [
+        1312,
+        420,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 117,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9w3m94fu",
+      "id": "117",
+      "name": "mini-text-。。。",
+      "bbox": [
+        1320,
+        430,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "。。。",
+      "textPreview": "。。。",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "。。。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "。。。",
+          "runs": [
+            {
+              "index": 1,
+              "text": "。。。",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 118,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2hwfyxob",
+      "id": "118",
+      "name": "frame-C端用户服务",
+      "bbox": [
+        1466,
+        286,
+        146,
+        46
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#EEF7E8",
+      "lineColor": "#DAE7CF",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 119,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r2p8nqxs",
+      "id": "119",
+      "bbox": [
+        1476,
+        302,
+        128,
+        16
+      ],
+      "geometry": "rect",
+      "text": "C端用户服务",
+      "textPreview": "C端用户服务",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "C端用户服务"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "C端用户服务",
+          "runs": [
+            {
+              "index": 1,
+              "text": "C端用户服务",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#1D2738"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 120,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/j2t83itg",
+      "id": "120",
+      "name": "mini-优惠券领取",
+      "bbox": [
+        1476,
+        340,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 121,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qh0fepkz",
+      "id": "121",
+      "name": "mini-text-优惠券领取",
+      "bbox": [
+        1484,
+        350,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "优惠券领取",
+      "textPreview": "优惠券领取",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "优惠券领取"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "优惠券领取",
+          "runs": [
+            {
+              "index": 1,
+              "text": "优惠券领取",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 122,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/18jqh0fe",
+      "id": "122",
+      "name": "mini-场馆预约",
+      "bbox": [
+        1476,
+        380,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#7DB84C",
+      "lineColor": "#7DB84C",
+      "lineWidth": 1
+    },
+    {
+      "order": 123,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8nqxs72x",
+      "id": "123",
+      "name": "mini-text-场馆预约",
+      "bbox": [
+        1484,
+        390,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "场馆预约",
+      "textPreview": "场馆预约",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "场馆预约"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "场馆预约",
+          "runs": [
+            {
+              "index": 1,
+              "text": "场馆预约",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 124,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jqh0fepk",
+      "id": "124",
+      "bbox": [
+        232,
+        530,
+        80,
+        40
+      ],
+      "geometry": "rect",
+      "text": "应用\n开发层",
+      "textPreview": "应用 | 开发层",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "应用"
+          },
+          {
+            "index": 2,
+            "text": "开发层"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "应用",
+          "runs": [
+            {
+              "index": 1,
+              "text": "应用",
+              "fontSize": 20,
+              "typeface": "PingFang SC",
+              "color": "#46556B",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "开发层",
+          "runs": [
+            {
+              "index": 1,
+              "text": "开发层",
+              "fontSize": 20,
+              "typeface": "PingFang SC",
+              "color": "#46556B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 125,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q5o7qpg3",
+      "id": "125",
+      "name": "frame-应用开发",
+      "bbox": [
+        534,
+        500,
+        132,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F5F8FD",
+      "lineColor": "#D7E3F2",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 126,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1w7mp0bi",
+      "id": "126",
+      "bbox": [
+        544,
+        506,
+        112,
+        16
+      ],
+      "geometry": "rect",
+      "text": "应用开发",
+      "textPreview": "应用开发",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "应用开发"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "应用开发",
+          "runs": [
+            {
+              "index": 1,
+              "text": "应用开发",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#46556B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 127,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8bat47y1",
+      "id": "127",
+      "name": "frame-应用管理",
+      "bbox": [
+        1250,
+        500,
+        132,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F5F8FD",
+      "lineColor": "#D7E3F2",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 128,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ji5snelo",
+      "id": "128",
+      "bbox": [
+        1260,
+        506,
+        112,
+        16
+      ],
+      "geometry": "rect",
+      "text": "应用管理",
+      "textPreview": "应用管理",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "应用管理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "应用管理",
+          "runs": [
+            {
+              "index": 1,
+              "text": "应用管理",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#46556B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 129,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/uxc3ylc7",
+      "id": "129",
+      "name": "mini-数字孪生",
+      "bbox": [
+        360,
+        530,
+        122,
+        34
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 130,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4vmtwra5",
+      "id": "130",
+      "name": "mini-text-数字孪生",
+      "bbox": [
+        368,
+        540,
+        108,
+        16
+      ],
+      "geometry": "rect",
+      "text": "数字孪生",
+      "textPreview": "数字孪生",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数字孪生"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数字孪生",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数字孪生",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 131,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tgfmlkjm",
+      "id": "131",
+      "name": "mini-智能体编排",
+      "bbox": [
+        498,
+        530,
+        122,
+        34
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 132,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mp0bi9s3",
+      "id": "132",
+      "name": "mini-text-智能体编排",
+      "bbox": [
+        506,
+        540,
+        108,
+        16
+      ],
+      "geometry": "rect",
+      "text": "智能体编排",
+      "textPreview": "智能体编排",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "智能体编排"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "智能体编排",
+          "runs": [
+            {
+              "index": 1,
+              "text": "智能体编排",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 133,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bat47y1k",
+      "id": "133",
+      "name": "mini-算法训练",
+      "bbox": [
+        636,
+        530,
+        122,
+        34
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 134,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/47y1kre1",
+      "id": "134",
+      "name": "mini-text-算法训练",
+      "bbox": [
+        644,
+        540,
+        108,
+        16
+      ],
+      "geometry": "rect",
+      "text": "算法训练",
+      "textPreview": "算法训练",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "算法训练"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "算法训练",
+          "runs": [
+            {
+              "index": 1,
+              "text": "算法训练",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 135,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tsvu9kni",
+      "id": "135",
+      "name": "mini-VR引擎&地图",
+      "bbox": [
+        774,
+        530,
+        122,
+        34
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 136,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m1cfa9w3",
+      "id": "136",
+      "name": "mini-text-VR引擎&地图",
+      "bbox": [
+        782,
+        540,
+        108,
+        16
+      ],
+      "geometry": "rect",
+      "text": "VR引擎&地图",
+      "textPreview": "VR引擎&地图",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "VR引擎&地图"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "VR引擎&地图",
+          "runs": [
+            {
+              "index": 1,
+              "text": "VR引擎&地图",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 137,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bm58z25k",
+      "id": "137",
+      "name": "mini-可视化BI工具",
+      "bbox": [
+        360,
+        576,
+        122,
+        34
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 138,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4byhgn29",
+      "id": "138",
+      "name": "mini-text-可视化BI工具",
+      "bbox": [
+        368,
+        586,
+        108,
+        16
+      ],
+      "geometry": "rect",
+      "text": "可视化BI工具",
+      "textPreview": "可视化BI工具",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "可视化BI工具"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "可视化BI工具",
+          "runs": [
+            {
+              "index": 1,
+              "text": "可视化BI工具",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 139,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/twra5gbq",
+      "id": "139",
+      "name": "mini-业务流程编排",
+      "bbox": [
+        498,
+        576,
+        122,
+        34
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 140,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5o7qpg3e",
+      "id": "140",
+      "name": "mini-text-业务流程编排",
+      "bbox": [
+        506,
+        586,
+        108,
+        16
+      ],
+      "geometry": "rect",
+      "text": "业务流程编排",
+      "textPreview": "业务流程编排",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "业务流程编排"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "业务流程编排",
+          "runs": [
+            {
+              "index": 1,
+              "text": "业务流程编排",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 141,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g3ex0nux",
+      "id": "141",
+      "name": "mini-低代码开发",
+      "bbox": [
+        636,
+        576,
+        122,
+        34
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 142,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nih4byhg",
+      "id": "142",
+      "name": "mini-text-低代码开发",
+      "bbox": [
+        644,
+        586,
+        108,
+        16
+      ],
+      "geometry": "rect",
+      "text": "低代码开发",
+      "textPreview": "低代码开发",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "低代码开发"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "低代码开发",
+          "runs": [
+            {
+              "index": 1,
+              "text": "低代码开发",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 143,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yxobm58z",
+      "id": "143",
+      "name": "mini-数据工程编排",
+      "bbox": [
+        774,
+        576,
+        122,
+        34
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 144,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9cvixcze",
+      "id": "144",
+      "name": "mini-text-数据工程编排",
+      "bbox": [
+        782,
+        586,
+        108,
+        16
+      ],
+      "geometry": "rect",
+      "text": "数据工程编排",
+      "textPreview": "数据工程编排",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据工程编排"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据工程编排",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据工程编排",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 145,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gr2p8nqx",
+      "id": "145",
+      "name": "mini-应用门户",
+      "bbox": [
+        1166,
+        530,
+        122,
+        34
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 146,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r65wjudg",
+      "id": "146",
+      "name": "mini-text-应用门户",
+      "bbox": [
+        1174,
+        540,
+        108,
+        16
+      ],
+      "geometry": "rect",
+      "text": "应用门户",
+      "textPreview": "应用门户",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "应用门户"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "应用门户",
+          "runs": [
+            {
+              "index": 1,
+              "text": "应用门户",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 147,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ylc7u54z",
+      "id": "147",
+      "name": "mini-智能体商城",
+      "bbox": [
+        1320,
+        530,
+        122,
+        34
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 148,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/90je9cvi",
+      "id": "148",
+      "name": "mini-text-智能体商城",
+      "bbox": [
+        1328,
+        540,
+        108,
+        16
+      ],
+      "geometry": "rect",
+      "text": "智能体商城",
+      "textPreview": "智能体商城",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "智能体商城"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "智能体商城",
+          "runs": [
+            {
+              "index": 1,
+              "text": "智能体商城",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 149,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gfmlkjm1",
+      "id": "149",
+      "name": "mini-API管理",
+      "bbox": [
+        1166,
+        576,
+        122,
+        34
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 150,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a1gvy90j",
+      "id": "150",
+      "name": "mini-text-API管理",
+      "bbox": [
+        1174,
+        586,
+        108,
+        16
+      ],
+      "geometry": "rect",
+      "text": "API管理",
+      "textPreview": "API管理",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "API管理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "API管理",
+          "runs": [
+            {
+              "index": 1,
+              "text": "API管理",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 151,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zidonyd0",
+      "id": "151",
+      "name": "mini-认证和授权",
+      "bbox": [
+        1320,
+        576,
+        122,
+        34
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 152,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/s36hcrmh",
+      "id": "152",
+      "name": "mini-text-认证和授权",
+      "bbox": [
+        1328,
+        586,
+        108,
+        16
+      ],
+      "geometry": "rect",
+      "text": "认证和授权",
+      "textPreview": "认证和授权",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "认证和授权"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "认证和授权",
+          "runs": [
+            {
+              "index": 1,
+              "text": "认证和授权",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 153,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hoza1gvy",
+      "id": "153",
+      "bbox": [
+        232,
+        646,
+        80,
+        40
+      ],
+      "geometry": "rect",
+      "text": "数据\n服务层",
+      "textPreview": "数据 | 服务层",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据"
+          },
+          {
+            "index": 2,
+            "text": "服务层"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据",
+              "fontSize": 20,
+              "typeface": "PingFang SC",
+              "color": "#46556B",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "服务层",
+          "runs": [
+            {
+              "index": 1,
+              "text": "服务层",
+              "fontSize": 20,
+              "typeface": "PingFang SC",
+              "color": "#46556B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 154,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ap4r65wj",
+      "id": "154",
+      "name": "frame-数据能力中心",
+      "bbox": [
+        552,
+        616,
+        144,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F5F8FD",
+      "lineColor": "#D7E3F2",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 155,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/za1gvy90",
+      "id": "155",
+      "bbox": [
+        562,
+        622,
+        124,
+        16
+      ],
+      "geometry": "rect",
+      "text": "数据能力中心",
+      "textPreview": "数据能力中心",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据能力中心"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据能力中心",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据能力中心",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#46556B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 156,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/svu9knih",
+      "id": "156",
+      "name": "mini-BIM数据域",
+      "bbox": [
+        360,
+        650,
+        128,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 157,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hgn29gr2",
+      "id": "157",
+      "name": "mini-text-BIM数据域",
+      "bbox": [
+        368,
+        660,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "BIM数据域",
+      "textPreview": "BIM数据域",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "BIM数据域"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "BIM数据域",
+          "runs": [
+            {
+              "index": 1,
+              "text": "BIM数据域",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 158,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/adsji5sn",
+      "id": "158",
+      "name": "mini-建造数据域",
+      "bbox": [
+        504,
+        650,
+        128,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 159,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3ylc7u54",
+      "id": "159",
+      "name": "mini-text-建造数据域",
+      "bbox": [
+        512,
+        660,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "建造数据域",
+      "textPreview": "建造数据域",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "建造数据域"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "建造数据域",
+          "runs": [
+            {
+              "index": 1,
+              "text": "建造数据域",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 160,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vu9knih4",
+      "id": "160",
+      "name": "mini-设备数据域",
+      "bbox": [
+        648,
+        650,
+        128,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 161,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/29gr2p8n",
+      "id": "161",
+      "name": "mini-text-设备数据域",
+      "bbox": [
+        656,
+        660,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "设备数据域",
+      "textPreview": "设备数据域",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "设备数据域"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "设备数据域",
+          "runs": [
+            {
+              "index": 1,
+              "text": "设备数据域",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 162,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d0z61032",
+      "id": "162",
+      "name": "mini-能耗数据域",
+      "bbox": [
+        360,
+        692,
+        128,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 163,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kf6dcbul",
+      "id": "163",
+      "name": "mini-text-能耗数据域",
+      "bbox": [
+        368,
+        702,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "能耗数据域",
+      "textPreview": "能耗数据域",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "能耗数据域"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "能耗数据域",
+          "runs": [
+            {
+              "index": 1,
+              "text": "能耗数据域",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 164,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/v6psfil0",
+      "id": "164",
+      "name": "mini-碳排数据域",
+      "bbox": [
+        504,
+        692,
+        128,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 165,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2lszqtcj",
+      "id": "165",
+      "name": "mini-text-碳排数据域",
+      "bbox": [
+        512,
+        702,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "碳排数据域",
+      "textPreview": "碳排数据域",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "碳排数据域"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "碳排数据域",
+          "runs": [
+            {
+              "index": 1,
+              "text": "碳排数据域",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 166,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d8bat47y",
+      "id": "166",
+      "name": "mini-态势感知数据域",
+      "bbox": [
+        648,
+        692,
+        128,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 167,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/knih4byh",
+      "id": "167",
+      "name": "mini-text-态势感知数据域",
+      "bbox": [
+        656,
+        702,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "态势感知数据域",
+      "textPreview": "态势感知数据域",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "态势感知数据域"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "态势感知数据域",
+          "runs": [
+            {
+              "index": 1,
+              "text": "态势感知数据域",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 168,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/val87ed8",
+      "id": "168",
+      "name": "mini-分布式存储",
+      "bbox": [
+        800,
+        668,
+        138,
+        54
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 169,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6psfil0r",
+      "id": "169",
+      "name": "mini-text-分布式存储",
+      "bbox": [
+        808,
+        688,
+        124,
+        16
+      ],
+      "geometry": "rect",
+      "text": "分布式存储",
+      "textPreview": "分布式存储",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "分布式存储"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "分布式存储",
+          "runs": [
+            {
+              "index": 1,
+              "text": "分布式存储",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 170,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gn29gr2p",
+      "id": "170",
+      "name": "frame-大数据技术支撑工具体系",
+      "bbox": [
+        1120,
+        616,
+        208,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F5F8FD",
+      "lineColor": "#D7E3F2",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 171,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/58z25kb6",
+      "id": "171",
+      "bbox": [
+        1130,
+        622,
+        188,
+        16
+      ],
+      "geometry": "rect",
+      "text": "大数据技术支撑工具体系",
+      "textPreview": "大数据技术支撑工具体系",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "大数据技术支撑工具体系"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "大数据技术支撑工具体系",
+          "runs": [
+            {
+              "index": 1,
+              "text": "大数据技术支撑工具体系",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#46556B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 172,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yhgn29gr",
+      "id": "172",
+      "name": "mini-实时计算引擎",
+      "bbox": [
+        1008,
+        650,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 173,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/n29gr2p8",
+      "id": "173",
+      "name": "mini-text-实时计算引擎",
+      "bbox": [
+        1016,
+        660,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "实时计算引擎",
+      "textPreview": "实时计算引擎",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "实时计算引擎"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "实时计算引擎",
+          "runs": [
+            {
+              "index": 1,
+              "text": "实时计算引擎",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 174,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gbq1oryt",
+      "id": "174",
+      "name": "mini-数据集成工具",
+      "bbox": [
+        1150,
+        650,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 175,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5wjudg7a",
+      "id": "175",
+      "name": "mini-text-数据集成工具",
+      "bbox": [
+        1158,
+        660,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "数据集成工具",
+      "textPreview": "数据集成工具",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据集成工具"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据集成工具",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据集成工具",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 176,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/y90je9cv",
+      "id": "176",
+      "name": "mini-任务调度工具",
+      "bbox": [
+        1292,
+        650,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 177,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nuxc3ylc",
+      "id": "177",
+      "name": "mini-text-任务调度工具",
+      "bbox": [
+        1300,
+        660,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "任务调度工具",
+      "textPreview": "任务调度工具",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "任务调度工具"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "任务调度工具",
+          "runs": [
+            {
+              "index": 1,
+              "text": "任务调度工具",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 178,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cbulwval",
+      "id": "178",
+      "name": "mini-数据治理工具",
+      "bbox": [
+        1434,
+        650,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 179,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5sneloj2",
+      "id": "179",
+      "name": "mini-text-数据治理工具",
+      "bbox": [
+        1442,
+        660,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "数据治理工具",
+      "textPreview": "数据治理工具",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据治理工具"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据治理工具",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据治理工具",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 180,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d0z61032",
+      "id": "180",
+      "name": "mini-离线计算引擎",
+      "bbox": [
+        1008,
+        692,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 181,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kf6dcbul",
+      "id": "181",
+      "name": "mini-text-离线计算引擎",
+      "bbox": [
+        1016,
+        702,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "离线计算引擎",
+      "textPreview": "离线计算引擎",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "离线计算引擎"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "离线计算引擎",
+          "runs": [
+            {
+              "index": 1,
+              "text": "离线计算引擎",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 182,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vu9knih4",
+      "id": "182",
+      "name": "mini-数据开发工具",
+      "bbox": [
+        1150,
+        692,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 183,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/29gr2p8n",
+      "id": "183",
+      "name": "mini-text-数据开发工具",
+      "bbox": [
+        1158,
+        702,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "数据开发工具",
+      "textPreview": "数据开发工具",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据开发工具"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据开发工具",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据开发工具",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 184,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d8bat47y",
+      "id": "184",
+      "name": "mini-服务开发工具",
+      "bbox": [
+        1292,
+        692,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 185,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/knih4byh",
+      "id": "185",
+      "name": "mini-text-服务开发工具",
+      "bbox": [
+        1300,
+        702,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "服务开发工具",
+      "textPreview": "服务开发工具",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "服务开发工具"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "服务开发工具",
+          "runs": [
+            {
+              "index": 1,
+              "text": "服务开发工具",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 186,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/v6psfil0",
+      "id": "186",
+      "name": "mini-数据运维工具",
+      "bbox": [
+        1434,
+        692,
+        126,
+        30
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 187,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2lszqtcj",
+      "id": "187",
+      "name": "mini-text-数据运维工具",
+      "bbox": [
+        1442,
+        702,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "数据运维工具",
+      "textPreview": "数据运维工具",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据运维工具"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据运维工具",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据运维工具",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 188,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dcbulwva",
+      "id": "188",
+      "bbox": [
+        232,
+        790,
+        80,
+        40
+      ],
+      "geometry": "rect",
+      "text": "物联\n管理层",
+      "textPreview": "物联 | 管理层",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "物联"
+          },
+          {
+            "index": 2,
+            "text": "管理层"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "物联",
+          "runs": [
+            {
+              "index": 1,
+              "text": "物联",
+              "fontSize": 20,
+              "typeface": "PingFang SC",
+              "color": "#46556B",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "管理层",
+          "runs": [
+            {
+              "index": 1,
+              "text": "管理层",
+              "fontSize": 20,
+              "typeface": "PingFang SC",
+              "color": "#46556B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 189,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kre1w7mp",
+      "id": "189",
+      "name": "frame-平台管理",
+      "bbox": [
+        464,
+        760,
+        108,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F5F8FD",
+      "lineColor": "#D7E3F2",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 190,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ytsvu9kn",
+      "id": "190",
+      "bbox": [
+        474,
+        766,
+        88,
+        16
+      ],
+      "geometry": "rect",
+      "text": "平台管理",
+      "textPreview": "平台管理",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "平台管理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "平台管理",
+          "runs": [
+            {
+              "index": 1,
+              "text": "平台管理",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#46556B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 191,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/neloj2t8",
+      "id": "191",
+      "name": "mini-前端控制台",
+      "bbox": [
+        360,
+        790,
+        138,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 192,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/czed8v6p",
+      "id": "192",
+      "name": "mini-text-前端控制台",
+      "bbox": [
+        368,
+        798,
+        124,
+        12
+      ],
+      "geometry": "rect",
+      "text": "前端控制台",
+      "textPreview": "前端控制台",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "前端控制台"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "前端控制台",
+          "runs": [
+            {
+              "index": 1,
+              "text": "前端控制台",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 193,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5kb6xkf6",
+      "id": "193",
+      "name": "mini-运行监视",
+      "bbox": [
+        514,
+        790,
+        138,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 194,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u54zidon",
+      "id": "194",
+      "name": "mini-text-运行监视",
+      "bbox": [
+        522,
+        798,
+        124,
+        12
+      ],
+      "geometry": "rect",
+      "text": "运行监视",
+      "textPreview": "运行监视",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "运行监视"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "运行监视",
+          "runs": [
+            {
+              "index": 1,
+              "text": "运行监视",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 195,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nqxs72x4",
+      "id": "195",
+      "name": "mini-安全管理",
+      "bbox": [
+        360,
+        828,
+        138,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 196,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cbulwval",
+      "id": "196",
+      "name": "mini-text-安全管理",
+      "bbox": [
+        368,
+        836,
+        124,
+        12
+      ],
+      "geometry": "rect",
+      "text": "安全管理",
+      "textPreview": "安全管理",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "安全管理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "安全管理",
+          "runs": [
+            {
+              "index": 1,
+              "text": "安全管理",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 197,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5sneloj2",
+      "id": "197",
+      "name": "mini-系统管理",
+      "bbox": [
+        514,
+        828,
+        138,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 198,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/y90je9cv",
+      "id": "198",
+      "name": "mini-text-系统管理",
+      "bbox": [
+        522,
+        836,
+        124,
+        12
+      ],
+      "geometry": "rect",
+      "text": "系统管理",
+      "textPreview": "系统管理",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "系统管理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "系统管理",
+          "runs": [
+            {
+              "index": 1,
+              "text": "系统管理",
+              "fontSize": 13,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 199,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nuxc3ylc",
+      "id": "199",
+      "name": "frame-物联服务",
+      "bbox": [
+        926,
+        760,
+        108,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F5F8FD",
+      "lineColor": "#D7E3F2",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 200,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/29gr2p8n",
+      "id": "200",
+      "bbox": [
+        936,
+        766,
+        88,
+        16
+      ],
+      "geometry": "rect",
+      "text": "物联服务",
+      "textPreview": "物联服务",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "物联服务"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "物联服务",
+          "runs": [
+            {
+              "index": 1,
+              "text": "物联服务",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#46556B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 201,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vu9knih4",
+      "id": "201",
+      "name": "mini-规则引擎管理",
+      "bbox": [
+        724,
+        790,
+        128,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 202,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kf6dcbul",
+      "id": "202",
+      "name": "mini-text-规则引擎管理",
+      "bbox": [
+        732,
+        798,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "规则引擎管理",
+      "textPreview": "规则引擎管理",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "规则引擎管理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "规则引擎管理",
+          "runs": [
+            {
+              "index": 1,
+              "text": "规则引擎管理",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 203,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d0z61032",
+      "id": "203",
+      "name": "mini-物模型管理",
+      "bbox": [
+        868,
+        790,
+        128,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 204,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2lszqtcj",
+      "id": "204",
+      "name": "mini-text-物模型管理",
+      "bbox": [
+        876,
+        798,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "物模型管理",
+      "textPreview": "物模型管理",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "物模型管理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "物模型管理",
+          "runs": [
+            {
+              "index": 1,
+              "text": "物模型管理",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 205,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/v6psfil0",
+      "id": "205",
+      "name": "mini-数据转发",
+      "bbox": [
+        1012,
+        790,
+        128,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 206,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/knih4byh",
+      "id": "206",
+      "name": "mini-text-数据转发",
+      "bbox": [
+        1020,
+        798,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "数据转发",
+      "textPreview": "数据转发",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据转发"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据转发",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据转发",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 207,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d8bat47y",
+      "id": "207",
+      "name": "mini-边平台管理",
+      "bbox": [
+        724,
+        828,
+        128,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 208,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6psfil0r",
+      "id": "208",
+      "name": "mini-text-边平台管理",
+      "bbox": [
+        732,
+        836,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "边平台管理",
+      "textPreview": "边平台管理",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "边平台管理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "边平台管理",
+          "runs": [
+            {
+              "index": 1,
+              "text": "边平台管理",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 209,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/val87ed8",
+      "id": "209",
+      "name": "mini-设备管理",
+      "bbox": [
+        868,
+        828,
+        128,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 210,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hgn29gr2",
+      "id": "210",
+      "name": "mini-text-设备管理",
+      "bbox": [
+        876,
+        836,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "设备管理",
+      "textPreview": "设备管理",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "设备管理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "设备管理",
+          "runs": [
+            {
+              "index": 1,
+              "text": "设备管理",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 211,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/svu9knih",
+      "id": "211",
+      "name": "mini-物联API",
+      "bbox": [
+        1012,
+        828,
+        128,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 212,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/za1gvy90",
+      "id": "212",
+      "name": "mini-text-物联API",
+      "bbox": [
+        1020,
+        836,
+        112,
+        12
+      ],
+      "geometry": "rect",
+      "text": "物联API",
+      "textPreview": "物联API",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "物联API"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "物联API",
+          "runs": [
+            {
+              "index": 1,
+              "text": "物联API",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 213,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ap4r65wj",
+      "id": "213",
+      "name": "frame-消息服务",
+      "bbox": [
+        1348,
+        760,
+        108,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F5F8FD",
+      "lineColor": "#D7E3F2",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 214,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hoza1gvy",
+      "id": "214",
+      "bbox": [
+        1358,
+        766,
+        88,
+        16
+      ],
+      "geometry": "rect",
+      "text": "消息服务",
+      "textPreview": "消息服务",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "消息服务"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "消息服务",
+          "runs": [
+            {
+              "index": 1,
+              "text": "消息服务",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#46556B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 215,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/s36hcrmh",
+      "id": "215",
+      "name": "mini-数据转发",
+      "bbox": [
+        1260,
+        790,
+        138,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 216,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zidonyd0",
+      "id": "216",
+      "name": "mini-text-数据转发",
+      "bbox": [
+        1268,
+        798,
+        124,
+        12
+      ],
+      "geometry": "rect",
+      "text": "数据转发",
+      "textPreview": "数据转发",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据转发"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据转发",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据转发",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 217,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a1gvy90j",
+      "id": "217",
+      "name": "mini-数据清洗",
+      "bbox": [
+        1414,
+        790,
+        138,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 218,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lszqtcj6",
+      "id": "218",
+      "name": "mini-text-数据清洗",
+      "bbox": [
+        1422,
+        798,
+        124,
+        12
+      ],
+      "geometry": "rect",
+      "text": "数据清洗",
+      "textPreview": "数据清洗",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据清洗"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据清洗",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据清洗",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 219,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/s72x4nap",
+      "id": "219",
+      "name": "mini-物联API",
+      "bbox": [
+        1260,
+        828,
+        138,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 220,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8z25kb6x",
+      "id": "220",
+      "name": "mini-text-物联API",
+      "bbox": [
+        1268,
+        836,
+        124,
+        12
+      ],
+      "geometry": "rect",
+      "text": "物联API",
+      "textPreview": "物联API",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "物联API"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "物联API",
+          "runs": [
+            {
+              "index": 1,
+              "text": "物联API",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 221,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1gvy90je",
+      "id": "221",
+      "name": "mini-数据缓存",
+      "bbox": [
+        1414,
+        828,
+        138,
+        28
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 222,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qtcj6tov",
+      "id": "222",
+      "name": "mini-text-数据缓存",
+      "bbox": [
+        1422,
+        836,
+        124,
+        12
+      ],
+      "geometry": "rect",
+      "text": "数据缓存",
+      "textPreview": "数据缓存",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据缓存"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据缓存",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据缓存",
+              "fontSize": 12,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 223,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/je9cvixc",
+      "id": "223",
+      "bbox": [
+        232,
+        892,
+        80,
+        40
+      ],
+      "geometry": "rect",
+      "text": "设备\n接入层",
+      "textPreview": "设备 | 接入层",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "设备"
+          },
+          {
+            "index": 2,
+            "text": "接入层"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "设备",
+          "runs": [
+            {
+              "index": 1,
+              "text": "设备",
+              "fontSize": 20,
+              "typeface": "PingFang SC",
+              "color": "#46556B",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "接入层",
+          "runs": [
+            {
+              "index": 1,
+              "text": "接入层",
+              "fontSize": 20,
+              "typeface": "PingFang SC",
+              "color": "#46556B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 224,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/87ed8bat",
+      "id": "224",
+      "name": "mini-协议适配",
+      "bbox": [
+        360,
+        900,
+        224,
+        40
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 225,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xs72x4na",
+      "id": "225",
+      "name": "mini-text-协议适配",
+      "bbox": [
+        368,
+        912,
+        208,
+        16
+      ],
+      "geometry": "rect",
+      "text": "协议适配",
+      "textPreview": "协议适配",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "协议适配"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "协议适配",
+          "runs": [
+            {
+              "index": 1,
+              "text": "协议适配",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 226,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q1orytsv",
+      "id": "226",
+      "name": "mini-安全认证",
+      "bbox": [
+        650,
+        900,
+        224,
+        40
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 227,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fmlkjm1c",
+      "id": "227",
+      "name": "mini-text-安全认证",
+      "bbox": [
+        658,
+        912,
+        208,
+        16
+      ],
+      "geometry": "rect",
+      "text": "安全认证",
+      "textPreview": "安全认证",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "安全认证"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "安全认证",
+          "runs": [
+            {
+              "index": 1,
+              "text": "安全认证",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 228,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8jqh0fep",
+      "id": "228",
+      "name": "mini-数据采集",
+      "bbox": [
+        940,
+        900,
+        224,
+        40
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 229,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x4nap4r6",
+      "id": "229",
+      "name": "mini-text-数据采集",
+      "bbox": [
+        948,
+        912,
+        208,
+        16
+      ],
+      "geometry": "rect",
+      "text": "数据采集",
+      "textPreview": "数据采集",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据采集"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据采集",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据采集",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 230,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/n29gr2p8",
+      "id": "230",
+      "name": "mini-数据传输",
+      "bbox": [
+        1230,
+        900,
+        224,
+        40
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 231,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yhgn29gr",
+      "id": "231",
+      "name": "mini-text-数据传输",
+      "bbox": [
+        1238,
+        912,
+        208,
+        16
+      ],
+      "geometry": "rect",
+      "text": "数据传输",
+      "textPreview": "数据传输",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据传输"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据传输",
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据传输",
+              "fontSize": 15,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 232,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/58z25kb6",
+      "id": "232",
+      "bbox": [
+        230,
+        960,
+        80,
+        20
+      ],
+      "geometry": "rect",
+      "text": "边缘层",
+      "textPreview": "边缘层",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "边缘层"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "边缘层",
+          "runs": [
+            {
+              "index": 1,
+              "text": "边缘层",
+              "fontSize": 20,
+              "typeface": "PingFang SC",
+              "color": "#46556B",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 233,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gn29gr2p",
+      "id": "233",
+      "name": "mini-智能型网关",
+      "bbox": [
+        360,
+        962,
+        174,
+        34
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 234,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nuxc3ylc",
+      "id": "234",
+      "name": "mini-text-智能型网关",
+      "bbox": [
+        368,
+        972,
+        160,
+        16
+      ],
+      "geometry": "rect",
+      "text": "智能型网关",
+      "textPreview": "智能型网关",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "智能型网关"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "智能型网关",
+          "runs": [
+            {
+              "index": 1,
+              "text": "智能型网关",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 235,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/y90je9cv",
+      "id": "235",
+      "name": "mini-机器人",
+      "bbox": [
+        570,
+        962,
+        174,
+        34
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 236,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5wjudg7a",
+      "id": "236",
+      "name": "mini-text-机器人",
+      "bbox": [
+        578,
+        972,
+        160,
+        16
+      ],
+      "geometry": "rect",
+      "text": "机器人",
+      "textPreview": "机器人",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "机器人"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "机器人",
+          "runs": [
+            {
+              "index": 1,
+              "text": "机器人",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 237,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gbq1oryt",
+      "id": "237",
+      "name": "mini-摄像头",
+      "bbox": [
+        780,
+        962,
+        174,
+        34
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 238,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nqxs72x4",
+      "id": "238",
+      "name": "mini-text-摄像头",
+      "bbox": [
+        788,
+        972,
+        160,
+        16
+      ],
+      "geometry": "rect",
+      "text": "摄像头",
+      "textPreview": "摄像头",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "摄像头"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "摄像头",
+          "runs": [
+            {
+              "index": 1,
+              "text": "摄像头",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 239,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u54zidon",
+      "id": "239",
+      "name": "mini-智能电表",
+      "bbox": [
+        990,
+        962,
+        174,
+        34
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 240,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/e1w7mp0b",
+      "id": "240",
+      "name": "mini-text-智能电表",
+      "bbox": [
+        998,
+        972,
+        160,
+        16
+      ],
+      "geometry": "rect",
+      "text": "智能电表",
+      "textPreview": "智能电表",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "智能电表"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "智能电表",
+          "runs": [
+            {
+              "index": 1,
+              "text": "智能电表",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 241,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7mp0bi9s",
+      "id": "241",
+      "name": "mini-智能水表",
+      "bbox": [
+        1200,
+        962,
+        174,
+        34
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1267D8",
+      "lineColor": "#1267D8",
+      "lineWidth": 1
+    },
+    {
+      "order": 242,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/w7mp0bi9",
+      "id": "242",
+      "name": "mini-text-智能水表",
+      "bbox": [
+        1208,
+        972,
+        160,
+        16
+      ],
+      "geometry": "rect",
+      "text": "智能水表",
+      "textPreview": "智能水表",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "智能水表"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "智能水表",
+          "runs": [
+            {
+              "index": 1,
+              "text": "智能水表",
+              "fontSize": 14,
+              "typeface": "PingFang SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": []
+}

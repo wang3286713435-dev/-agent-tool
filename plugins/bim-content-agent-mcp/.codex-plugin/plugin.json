@@ -1,0 +1,40 @@
+{
+  "name": "bim-content-agent-mcp",
+  "version": "0.1.0",
+  "description": "MCP bridge that exposes the Zhuoyu Smart BIM Content Agent HTTP service as master-agent tools.",
+  "author": {
+    "name": "Zhuoyu Smart",
+    "email": "engineering@zhuoyusmart.local",
+    "url": "https://zhuoyusmart.local"
+  },
+  "license": "Proprietary",
+  "keywords": [
+    "mcp",
+    "bim",
+    "wechat",
+    "agent",
+    "zhuoyusmart"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "BIM Content Agent Tools",
+    "shortDescription": "Expose the BIM article agent as MCP tools for the master agent.",
+    "longDescription": "Starts a local MCP bridge over the BIM Content Agent HTTP service and provides article workflow tools, operating prompt access, and WeChat publishing actions for the master agent.",
+    "developerName": "Zhuoyu Smart",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Interactive"
+    ],
+    "websiteURL": "https://zhuoyusmart.local",
+    "privacyPolicyURL": "https://zhuoyusmart.local/privacy",
+    "termsOfServiceURL": "https://zhuoyusmart.local/terms",
+    "defaultPrompt": [
+      "Read the BIM article module operating prompt and check readiness.",
+      "Generate and review a new BIM article draft, then publish to WeChat draftbox.",
+      "Import WeChat history and refresh the BIM article agent context."
+    ],
+    "brandColor": "#2D6CDF"
+  }
+}

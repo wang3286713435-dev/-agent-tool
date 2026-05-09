@@ -1,0 +1,20 @@
+{
+  "name": "zhuoyusmart-local",
+  "interface": {
+    "displayName": "Zhuoyu Smart Local Plugins"
+  },
+  "plugins": [
+    {
+      "name": "bim-content-agent-mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/bim-content-agent-mcp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
