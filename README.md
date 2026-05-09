@@ -46,11 +46,13 @@
 
 ## 文档导航
 
+- Agent bootstrap：[AGENTS.md](/Users/Weishengsu/dev/zhuoyusmart/bim-content-agent/AGENTS.md)
 - 需求文档：[docs/requirements-v1.md](/Users/Weishengsu/dev/zhuoyusmart/bim-content-agent/docs/requirements-v1.md)
 - 设计文档：[docs/system-design-v1.md](/Users/Weishengsu/dev/zhuoyusmart/bim-content-agent/docs/system-design-v1.md)
 - 主 Agent API：[docs/master-agent-api.md](/Users/Weishengsu/dev/zhuoyusmart/bim-content-agent/docs/master-agent-api.md)
 - 主 Agent 交接手册：[docs/master-agent-article-module-handoff.md](/Users/Weishengsu/dev/zhuoyusmart/bim-content-agent/docs/master-agent-article-module-handoff.md)
 - 主 Agent 操作提示词：[docs/master-agent-operating-prompt.md](/Users/Weishengsu/dev/zhuoyusmart/bim-content-agent/docs/master-agent-operating-prompt.md)
+- Agent 完整上手说明：[docs/agent-bootstrap.md](/Users/Weishengsu/dev/zhuoyusmart/bim-content-agent/docs/agent-bootstrap.md)
 - MCP 工具接入说明：[docs/mcp-tool-integration.md](/Users/Weishengsu/dev/zhuoyusmart/bim-content-agent/docs/mcp-tool-integration.md)
 - GitHub 安装与 Agent 原生接入：[docs/github-agent-install.md](/Users/Weishengsu/dev/zhuoyusmart/bim-content-agent/docs/github-agent-install.md)
 - 公司业务全景上下文：[docs/company-context-for-agent.md](/Users/Weishengsu/dev/zhuoyusmart/bim-content-agent/docs/company-context-for-agent.md)
