@@ -48,6 +48,12 @@ npm install
 cd ../..
 ```
 
+If you want the guided path instead of manual steps, use:
+
+```bash
+npm run init:agent
+```
+
 ## 5. Runtime order
 
 1. Human configures `.env`

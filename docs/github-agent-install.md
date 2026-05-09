@@ -45,6 +45,12 @@ npm install
 cd ../..
 ```
 
+如果你希望一条命令完成“补 `.env` 模板、安装插件依赖、启动服务、验证插件”这一整套流程，直接运行：
+
+```bash
+npm run init:agent
+```
+
 ### 4. 配置环境变量
 
 ```bash
@@ -68,6 +74,8 @@ cp .env.example .env
 ```bash
 npm start
 ```
+
+如果 `.env` 已经填好，`npm run init:agent` 也会自动尝试完成启动和健康检查。
 
 默认端口：
 

@@ -72,6 +72,12 @@ npm install
 cd ../..
 ```
 
+Or use the guided initializer:
+
+```bash
+npm run init:agent
+```
+
 ### Configure
 
 ```bash

@@ -8,6 +8,7 @@
   },
   "description": "BIM content growth agent for Zhuoyu Smart, with master-agent APIs, review workflow, and publishing packages.",
   "scripts": {
+    "init:agent": "node scripts/init-agent.mjs",
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
     "cli": "node src/cli.js",

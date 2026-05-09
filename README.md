@@ -120,6 +120,14 @@ npm test
 npm start
 ```
 
+初始化新环境时，推荐直接执行：
+
+```bash
+npm run init:agent
+```
+
+如果 `.env` 还不存在，脚本会自动从 `.env.example` 生成并提示你补齐配置；如果 `.env` 已经填好，脚本会安装 MCP 插件依赖、尝试拉起服务并验证插件健康。
+
 默认地址：
 
 ```text
